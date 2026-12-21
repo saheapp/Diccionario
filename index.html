@@ -335,14 +335,8 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   $('res-q').addEventListener('click',function(e){if(e.target.closest('a'))hoja(null)});
   $('n-azar').onclick=function(){if(D.length)location.hash='#e-'+D[Math.floor(Math.random()*D.length)].id};
 
-  /* Neogras: solo palabras con letras y combinaciones que la fuente cubre */
-  function neoOK(w){
-    w=w.toLowerCase();
-    if(!/^[abcdefghijklmnoprstuvwz]+$/.test(w))return false;
-    if(/([aeiou])\1/.test(w))return false;
-    if(/[^aeiou_]h/.test(w.replace(/sch|sh|ch/g,'_')))return false;
-    return true;
-  }
+  /* Neogras: la fuente cubre todas las letras latinas; wh, th, zh, gh y nh se escriben con dos letras, c y q como k, y como j, dz como la s con virgulilla, y la vocal doble lleva marcador */
+  function neoOK(w){return /^[a-z-]+$/.test(w.toLowerCase())}
 
   /* entrada */
   function filaE(l,v){return '<div class="fila"><b>'+l+'</b>'+v+'</div>'}
