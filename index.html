@@ -418,6 +418,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 
   /* raíces, relaciones y conjugación */
   var RAIZ={};
+  function baseE(e){var n=0;while(e.der&&IDX[e.der]&&n++<5)e=IDX[e.der];return e}
   function raizKey(e){var a=e.ab.toLowerCase();if(e.cat==='verbo'&&/(en|em)$/.test(a))return a.slice(0,-2);return a}
   var NOCONJ={nirgen:1,reinem:1};
   var FUT={torven:'shael',zulfen:'hevn',pelden:'faer',okren:'kum',merten:'doar'};
@@ -452,12 +453,12 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     var g=RAIZ[key];if(!g){location.hash='#inicio';return false}
     $('e-ab').textContent=key;$('e-neo').hidden=true;$('e-pron').hidden=true;
     $('e-cat').textContent='raíz';$('e-def').textContent=g[0].def?' '+g[0].def:'';
-    var tr=[];g.forEach(function(x){if(tr.indexOf(x.es)<0)tr.push(x.es)});
-    var h=filaE('Significado','<span class="v">'+esc(tr.join(' · '))+'</span>');
-    h+=filaE('Formas','<span></span>');
-    h+=g.map(function(x){return '<div class="fila"><a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a> <span>— '+esc(x.cat)+'</span></div>'}).join('');
+    var h=filaE('Significado','<span class="v">'+esc(g[0].es)+'</span>');
+    h+=filaE('Palabra base','<a class="v" href="#e-'+g[0].id+'">'+esc(g[0].ab)+'</a>');
+    h+=filaE('Derivadas','<span></span>');
+    h+=g.slice(1).map(function(x){return '<div class="fila"><a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a> <span>— '+esc(x.es)+'</span></div>'}).join('');
     $('e-filas').innerHTML=h;
-    var ev=g.filter(conjOK)[0];
+    var ev=conjOK(g[0])?g[0]:null;
     $('e-conj').innerHTML=ev?conj(ev):'';
     document.title=key+' · Diccionario oficial del abaren';
     return true;
@@ -495,7 +496,8 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     if(ar)h+=filaE('Arcaísmos','<span class="v">'+ar.map(function(x){return '<a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a>'}).join(', ')+'</span>');
     if(e.tipo)h+=filaE('Tipo','<span class="v">'+esc(e.tipo)+'</span>');
     if(e.nota)h+=filaE('Nota','<span>'+esc(e.nota)+'</span>');
-    var rk=raizKey(e);if(RAIZ[rk])h+=filaE('Raíz','<a class="v" href="#r-'+encodeURIComponent(rk)+'">'+esc(rk)+'</a>');
+    if(e.der&&IDX[e.der])h+=filaE('Deriva de','<a class="v" href="#e-'+e.der+'">'+esc(IDX[e.der].ab)+'</a>');
+    var rk=raizKey(baseE(e));if(RAIZ[rk])h+=filaE('Raíz','<a class="v" href="#r-'+encodeURIComponent(rk)+'">'+esc(rk)+'</a>');
     if(e.sin)h+=filaE('Sinónimos',enlaces(e.sin));
     if(e.opu)h+=filaE('Opuestos',enlaces(e.opu));
     $('e-filas').innerHTML=h;
@@ -519,8 +521,10 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1491200').then(function(r){return r.json()}).then(function(j){
-    D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){var k=raizKey(e);(RAIZ[k]=RAIZ[k]||[]).push(e)}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
+  fetch('data.json?v=1491300').then(function(r){return r.json()}).then(function(j){
+    D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
+    j.forEach(function(e){if(e.cat!=='arcaísmo'){var k=raizKey(baseE(e));(RAIZ[k]=RAIZ[k]||[]).push(e)}});
+    Object.keys(RAIZ).forEach(function(k){if(RAIZ[k].length<2)delete RAIZ[k];else RAIZ[k].sort(function(a,b){return (a.der?1:0)-(b.der?1:0)})});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
 })();
