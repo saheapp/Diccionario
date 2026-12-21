@@ -166,6 +166,10 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 .banda .lin b{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#e3b845;font-weight:700}
 .banda .lin .ng{font-size:2rem;color:#f3efe2;line-height:1.2}
 .ficha{position:relative;margin:-1.6rem 0 0;background:var(--sf);border-radius:1.8rem;padding:1.4rem 1.3rem 1.5rem;box-shadow:var(--sh)}
+.pron{display:flex;align-items:center;gap:.7rem;margin:0 0 1.4rem;font-family:var(--serif);font-size:1.45rem;color:var(--green)}
+.pron button{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:inherit;display:grid;place-items:center}
+.pron button svg{width:.95rem;height:.95rem;fill:currentColor}
+.pron button.suena{background:var(--green);color:var(--sf)}
 .ficha ol{list-style:none;margin:0;padding:0;counter-reset:n}
 .ficha ol>li{counter-increment:n;display:grid;grid-template-columns:2rem 1fr;font-size:1.22rem;line-height:1.55}
 .ficha ol>li::before{content:counter(n)".";color:var(--tx);font-weight:700}
@@ -183,6 +187,10 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
       <div class="lin" id="e-neo" hidden><b>Neogras</b><span class="ng" lang="qab" id="e-neot"></span></div>
     </div></div>
     <div class="ficha">
+      <p class="pron" id="e-pron" aria-label="Pronunciación" hidden>
+        <button type="button" id="e-play" aria-label="Escuchar la pronunciación" title="Escuchar"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <span id="e-afi"></span>
+      </p>
       <ol><li><div>
         <span class="cat" id="e-cat"></span><span id="e-def"></span>
         <div id="e-filas"></div>
@@ -351,12 +359,26 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   /* Neogras: la fuente cubre todas las letras latinas; wh, th, zh, gh y nh se escriben con dos letras, c y q como k, y como j, dz como la s con virgulilla, y la vocal doble lleva marcador */
   function neoOK(w){return /^[a-z-]+$/.test(w.toLowerCase())}
 
+  var AUD=null;
   /* entrada */
   function filaE(l,v){return '<div class="fila"><b>'+l+'</b>'+v+'</div>'}
   function entrada(id){
     var e=IDX[id];if(!e){location.hash='#inicio';return false}
     $('e-ab').textContent=e.ab;
     var ok=neoOK(e.ab);$('e-neo').hidden=!ok;if(ok)$('e-neot').textContent=e.ab;
+    $('e-pron').hidden=!e.afi;
+    if(e.afi){
+      $('e-afi').textContent='['+e.afi+']';
+      var pb=$('e-play');pb.classList.remove('suena');
+      pb.onclick=function(){
+        try{
+          if(AUD){AUD.pause()}
+          AUD=new Audio('audio/'+e.id+'.mp3');pb.classList.add('suena');
+          AUD.onended=AUD.onerror=function(){pb.classList.remove('suena')};
+          var p=AUD.play();if(p&&p.catch)p.catch(function(){pb.classList.remove('suena')});
+        }catch(x){pb.classList.remove('suena')}
+      };
+    }
     $('e-cat').textContent=e.cat;
     $('e-def').textContent=e.def?' '+e.def:'';
     var h='';
