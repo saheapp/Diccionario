@@ -497,7 +497,8 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     if(e.tipo)h+=filaE('Tipo','<span class="v">'+esc(e.tipo)+'</span>');
     if(e.nota)h+=filaE('Nota','<span>'+esc(e.nota)+'</span>');
     if(e.der&&IDX[e.der])h+=filaE('Deriva de','<a class="v" href="#e-'+e.der+'">'+esc(IDX[e.der].ab)+'</a>');
-    var rk=raizKey(baseE(e));if(RAIZ[rk])h+=filaE('Raíz','<a class="v" href="#r-'+encodeURIComponent(rk)+'">'+esc(rk)+'</a>');
+    var rk=raizKey(baseE(e));if(RAIZ[rk]&&e.der&&rk!==baseE(e).ab.toLowerCase())h+=filaE('Raíz','<a class="v" href="#r-'+encodeURIComponent(rk)+'">'+esc(rk)+'</a>');
+    if(RAIZ[rk]&&!e.der)h+=filaE('Derivadas',enlaces(RAIZ[rk].slice(1).map(function(x){return x.id})));
     if(e.sin)h+=filaE('Sinónimos',enlaces(e.sin));
     if(e.opu)h+=filaE('Opuestos',enlaces(e.opu));
     $('e-filas').innerHTML=h;
@@ -521,7 +522,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1491500').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1491600').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     j.forEach(function(e){if(e.cat!=='arcaísmo'){var k=raizKey(baseE(e));(RAIZ[k]=RAIZ[k]||[]).push(e)}});
     Object.keys(RAIZ).forEach(function(k){if(RAIZ[k].length<2)delete RAIZ[k];else RAIZ[k].sort(function(a,b){return (a.der?1:0)-(b.der?1:0)})});
