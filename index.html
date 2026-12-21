@@ -519,7 +519,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1490900').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1491000').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){var k=raizKey(e);(RAIZ[k]=RAIZ[k]||[]).push(e)}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
