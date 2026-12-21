@@ -451,9 +451,11 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   function raizPag(key){
     var g=RAIZ[key];if(!g){location.hash='#inicio';return false}
     $('e-ab').textContent=key;$('e-neo').hidden=true;$('e-pron').hidden=true;
-    $('e-cat').textContent='raíz';$('e-def').textContent='';
-    var h=filaE('Formas','<span></span>');
-    h+=g.map(function(x){return '<div class="fila"><a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a> <span>— '+esc(x.cat)+' · '+esc(x.es)+'</span></div>'}).join('');
+    $('e-cat').textContent='raíz';$('e-def').textContent=g[0].def?' '+g[0].def:'';
+    var tr=[];g.forEach(function(x){if(tr.indexOf(x.es)<0)tr.push(x.es)});
+    var h=filaE('Significado','<span class="v">'+esc(tr.join(' · '))+'</span>');
+    h+=filaE('Formas','<span></span>');
+    h+=g.map(function(x){return '<div class="fila"><a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a> <span>— '+esc(x.cat)+'</span></div>'}).join('');
     $('e-filas').innerHTML=h;
     var ev=g.filter(conjOK)[0];
     $('e-conj').innerHTML=ev?conj(ev):'';
@@ -517,7 +519,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1490784').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1490785').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){var k=raizKey(e);(RAIZ[k]=RAIZ[k]||[]).push(e)}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
