@@ -287,7 +287,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 
   /* datos */
   var D=[],IDX={},BYAB={},ARC={};
-  var LET='abcdefghijklmnopqrstuvwxyz'.split('');
+  var LET='abcdefghijklmnopqrstuvwxyz'.split(''),LV=LET;
   var dir='ab',letra='a';
   function campo(e){return dir==='ab'?e.ab:e.es}
   function ini(e){return norm(campo(e)).charAt(0)}
@@ -301,8 +301,9 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   var A=$('alfa');
   function pintaAlfa(){
     var cnt={};D.forEach(function(e){var c=ini(e);cnt[c]=(cnt[c]||0)+1});
-    A.innerHTML=LET.map(function(l){
-      return '<a href="#l-'+l+'"'+(cnt[l]?'':' class="vac"')+'>'+l+'<small>'+(cnt[l]||0)+'</small></a>';
+    LV=LET.filter(function(l){return cnt[l]});
+    A.innerHTML=LV.map(function(l){
+      return '<a href="#l-'+l+'">'+l+'<small>'+cnt[l]+'</small></a>';
     }).join('');
   }
   function letraPag(l){
@@ -311,9 +312,9 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     $('l-t').textContent=l.toUpperCase();
     $('l-n').textContent=f.length?f.length+(f.length===1?' entrada':' entradas')+(dir==='ab'?' en abaren':' en español'):'Aún no hay entradas cargadas con esta letra.';
     $('res').innerHTML=f.map(fila).join('');
-    var i=LET.indexOf(l);
-    $('l-prev').onclick=function(){location.hash='#l-'+LET[(i+25)%26]};
-    $('l-next').onclick=function(){location.hash='#l-'+LET[(i+1)%26]};
+    var i=LV.indexOf(l),n=LV.length;
+    $('l-prev').onclick=function(){location.hash='#l-'+LV[(i+n-1)%n]};
+    $('l-next').onclick=function(){location.hash='#l-'+LV[(i+1)%n]};
     document.title='Letra '+l.toUpperCase()+' · Diccionario oficial del abaren';
   }
   function paso(d){A.scrollBy({left:d*A.clientWidth*.8,behavior:'smooth'})}
@@ -408,7 +409,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1490778').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1490779').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
