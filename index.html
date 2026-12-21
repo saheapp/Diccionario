@@ -92,11 +92,11 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 .alfa{display:flex;gap:.5rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.3rem 0;margin:0 -1rem;padding-inline:1rem;scroll-padding-inline:1rem;
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 1.6rem,#000 calc(100% - 1.6rem),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 1.6rem,#000 calc(100% - 1.6rem),transparent 100%)}
 .alfa::-webkit-scrollbar{display:none}
-.alfa button{flex:0 0 calc((100% - 2rem - 3.5rem)/8);min-width:2.5rem;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.1;scroll-snap-align:start;border:0;border-radius:1rem;background:var(--sf);font-family:var(--serif);font-weight:700;font-size:1.35rem;color:var(--tx);box-shadow:0 3px 12px rgba(23,26,74,.08);text-transform:uppercase}
-.alfa button small{font-family:var(--sans);font-size:.62rem;font-weight:700;color:var(--mut);text-transform:none}
-.alfa button.vac{opacity:.45}
-.alfa button[aria-pressed="true"]{background:var(--navy);color:#9dbcff}
-.alfa button[aria-pressed="true"] small{color:#b9c8f5}
+.alfa a{flex:0 0 calc((100% - 2rem - 3.5rem)/8);min-width:2.5rem;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.1;scroll-snap-align:start;border:0;border-radius:1rem;background:var(--sf);font-family:var(--serif);font-weight:700;font-size:1.35rem;color:var(--tx);box-shadow:0 3px 12px rgba(23,26,74,.08);text-transform:uppercase;text-decoration:none}
+.alfa a small{font-family:var(--sans);font-size:.62rem;font-weight:700;color:var(--mut);text-transform:none}
+.alfa a.vac{opacity:.45}
+
+
 .res{margin-top:.9rem;display:grid;gap:.6rem}
 .res .nota{color:var(--mut);font-size:.95rem;padding:.2rem .3rem}
 .item{display:flex;align-items:center;justify-content:space-between;gap:.8rem;background:var(--sf);border-radius:1.2rem;padding:.85rem 1.1rem;color:var(--tx);box-shadow:0 3px 12px rgba(23,26,74,.07)}
@@ -114,7 +114,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 <section class="vista" id="v-inicio">
   <p class="etq">Diccionario oficial</p>
   <h1 class="t">Diccionario del abaren</h1>
-  <p class="sub">Obra de consulta del idioma abaren. <span id="stats"></span></p>
+  <p class="sub">Obra de consulta del idioma abaren.</p>
 
   <div class="seg" role="group" aria-label="Dirección de consulta">
     <button type="button" id="d-ab" aria-pressed="true">Abaren → Español</button>
@@ -133,7 +133,6 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     </div>
   </div>
   <div class="alfa" id="alfa" role="group" aria-label="Letras"></div>
-  <div class="res" id="res" aria-live="polite"></div>
 
   <div class="escr">
     <p class="etq">Escritura oficial · Neogras</p>
@@ -141,6 +140,21 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     <p class="n ng" aria-hidden="true">0123456789</p>
     <small>El Neogras es la escritura oficial del país. Las palabras del diccionario se muestran también en este alfabeto.</small>
   </div>
+</section>
+
+<section class="vista" id="v-letra">
+  <article>
+    <div class="banda"><div class="in">
+      <p class="etq" style="color:#e3b845">Letra</p>
+      <h1 id="l-t"></h1>
+      <p id="l-n" style="margin:.6rem 0 0;color:#b9c8f5"></p>
+    </div></div>
+    <div class="res" id="res" style="margin-top:1.2rem" aria-live="polite"></div>
+    <div class="seg" style="margin-top:1.4rem;grid-template-columns:1fr 1fr">
+      <button type="button" id="l-prev">‹ Anterior</button>
+      <button type="button" id="l-next">Siguiente ›</button>
+    </div>
+  </article>
 </section>
 
 <section class="vista" id="v-entrada">
@@ -170,11 +184,10 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     </div></div>
     <div class="ficha">
       <ol><li><div>
-        <span class="cat" id="e-cat"></span>
+        <span class="cat" id="e-cat"></span><span id="e-def"></span>
         <div id="e-filas"></div>
       </div></li></ol>
     </div>
-    <p class="pie" id="e-fuente"></p>
   </article>
 </section>
 
@@ -276,24 +289,24 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     return '<a class="item" href="#e-'+e.id+'"><b>'+esc(p)+'</b><span>'+esc(q)+' · '+esc(e.cat)+'</span></a>';
   }
 
-  /* alfabeto */
+  /* alfabeto: cada letra abre su página */
   var A=$('alfa');
   function pintaAlfa(){
     var cnt={};D.forEach(function(e){var c=ini(e);cnt[c]=(cnt[c]||0)+1});
-    A.innerHTML='';
-    LET.forEach(function(l){
-      var b=document.createElement('button');b.type='button';b.setAttribute('data-l',l);
-      b.innerHTML=l+'<small>'+(cnt[l]||0)+'</small>';
-      if(!cnt[l])b.className='vac';
-      b.onclick=function(){letra=l;pintaLetra()};
-      A.appendChild(b);
-    });
-    pintaLetra();
+    A.innerHTML=LET.map(function(l){
+      return '<a href="#l-'+l+'"'+(cnt[l]?'':' class="vac"')+'>'+l+'<small>'+(cnt[l]||0)+'</small></a>';
+    }).join('');
   }
-  function pintaLetra(){
-    A.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===letra)});
-    var f=D.filter(function(e){return ini(e)===letra}).sort(orden);
-    $('res').innerHTML=f.length?'<p class="nota">'+f.length+(f.length===1?' entrada':' entradas')+' con la letra '+letra.toUpperCase()+'</p>'+f.map(fila).join(''):'<p class="nota">Aún no hay entradas cargadas con la letra '+letra.toUpperCase()+'.</p>';
+  function letraPag(l){
+    var f=D.filter(function(e){return ini(e)===l}).sort(orden);
+    letra=l;
+    $('l-t').textContent=l.toUpperCase();
+    $('l-n').textContent=f.length?f.length+(f.length===1?' entrada':' entradas')+(dir==='ab'?' en abaren':' en español'):'Aún no hay entradas cargadas con esta letra.';
+    $('res').innerHTML=f.map(fila).join('');
+    var i=LET.indexOf(l);
+    $('l-prev').onclick=function(){location.hash='#l-'+LET[(i+25)%26]};
+    $('l-next').onclick=function(){location.hash='#l-'+LET[(i+1)%26]};
+    document.title='Letra '+l.toUpperCase()+' · Diccionario oficial del abaren';
   }
   function paso(d){A.scrollBy({left:d*A.clientWidth*.8,behavior:'smooth'})}
   $('a-prev').onclick=function(){paso(-1)};
@@ -304,7 +317,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     $('d-ab').setAttribute('aria-pressed',dir==='ab');$('d-es').setAttribute('aria-pressed',dir==='es');
     $('campo-t').textContent=dir==='ab'?'Buscar una palabra en abaren':'Buscar una palabra en español';
     $('bq-t').textContent=dir==='ab'?'Buscar en abaren':'Buscar en español';
-    if(D.length)pintaAlfa();
+    if(D.length){pintaAlfa();vista()}
   }
   $('d-ab').onclick=function(){dir='ab';aplDir()};
   $('d-es').onclick=function(){dir='es';aplDir()};
@@ -345,6 +358,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     $('e-ab').textContent=e.ab;
     var ok=neoOK(e.ab);$('e-neo').hidden=!ok;if(ok)$('e-neot').textContent=e.ab;
     $('e-cat').textContent=e.cat;
+    $('e-def').textContent=e.def?' '+e.def:'';
     var h='';
     h+=filaE('Traducción','<span class="v">'+esc(e.es)+'</span>');
     if(e.art)h+=filaE('Artículo','<span class="v">'+e.art+'</span>');
@@ -356,17 +370,17 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     if(e.tipo)h+=filaE('Tipo','<span class="v">'+esc(e.tipo)+'</span>');
     if(e.nota)h+=filaE('Nota','<span>'+esc(e.nota)+'</span>');
     $('e-filas').innerHTML=h;
-    $('e-fuente').textContent=e.vol==='—'?'Palabra nueva registrada en la memoria del proyecto.':'Fuente: Vocabulario '+e.vol+', '+e.sec+'.';
     document.title=e.ab+' · Diccionario oficial del abaren';
     return true;
   }
 
   /* vistas por # */
   function vista(){
-    var h=location.hash||'#inicio',id='inicio';
+    var h=location.hash||'#inicio',id='inicio',m;
     if(/^#e-/.test(h)){if(!D.length)return;if(entrada(h.slice(3)))id='entrada'}
+    else if((m=/^#l-([a-z])$/.exec(h))){if(!D.length)return;letraPag(m[1]);id='letra'}
     if(id==='inicio')document.title='Diccionario oficial del abaren';
-    ['inicio','entrada'].forEach(function(v){$('v-'+v).classList.toggle('on',v===id)});
+    ['inicio','letra','entrada'].forEach(function(v){$('v-'+v).classList.toggle('on',v===id)});
     $('n-inicio').setAttribute('aria-current',id==='inicio');
     window.scrollTo(0,0);
   }
@@ -374,7 +388,6 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   aplDir();
   fetch('data.json').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
-    $('stats').textContent=D.length+' entradas de los Vocabularios IV y VII.';
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
 })();
