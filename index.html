@@ -212,6 +212,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
 
 <section class="vista" id="v-entrada">
 <style>
+[hidden]{display:none!important}
 .banda{margin:-5.2rem -1rem 0;padding:6.4rem 1.4rem 3.4rem;background:linear-gradient(165deg,#171a4a 0%,#202665 100%);color:#ece6d6;border-radius:0 0 2.2rem 2.2rem}
 .banda .in{max-width:40rem;margin:0 auto}
 .banda h1{font-size:3.1rem;line-height:1.08;color:#9dbcff;font-weight:700;overflow-wrap:anywhere}
@@ -249,6 +250,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
         <div id="e-filas"></div>
       </div></li></ol>
     </div>
+    <div class="doc" id="e-conj" style="margin-top:1rem"></div>
   </article>
 </section>
 
@@ -413,6 +415,52 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   /* Neogras: la fuente cubre todas las letras latinas; wh, th, zh, gh y nh se escriben con dos letras, c y q como k, y como j, dz como la s con virgulilla, y la vocal doble lleva marcador */
   function neoOK(w){return /^[a-z-]+$/.test(w.toLowerCase())}
 
+
+  /* raíces, relaciones y conjugación */
+  var RAIZ={};
+  function raizKey(e){var a=e.ab.toLowerCase();if(e.cat==='verbo'&&/(en|em)$/.test(a))return a.slice(0,-2);return a}
+  var NOCONJ={nirgen:1,reinem:1};
+  var FUT={torven:'shael',zulfen:'hevn',pelden:'faer',okren:'kum',merten:'doar'};
+  var OVR={torven:{pas:'ghort',part:'gharvun'}};
+  function conjOK(e){return e.cat==='verbo'&&/(en|em)$/.test(e.ab)&&!NOCONJ[e.id]}
+  var PER=['un','ow','ar, ed, fo','wos','ijl','jull, julla, julle'];
+  function tab(cab,filas){
+    return '<div class="tb"><table><thead><tr>'+cab.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr></thead><tbody>'+
+      filas.map(function(f){return '<tr>'+f.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
+  }
+  function sec(t,c,abierto){return '<details class="sec"'+(abierto?' open':'')+'><summary>'+t+'</summary><div class="cu">'+c+'</div></details>'}
+  function conj(e){
+    var inf=e.ab.toLowerCase(),r=inf.slice(0,-2),o=OVR[e.id]||{};
+    var pas=o.pas||inf+'ht',part=o.part||inf+'ht';
+    var P=function(t){return PER.map(function(p,i){return [p,r+t[i]]})};
+    var nir=['nirge','nirgst','nirgt','nirgen','nirgt','nirgen'],ser=['torve','torvst','torvt','torven','torvt','torven'];
+    var fr=FUT[e.id]?FUT[e.id]:r+'nir';
+    var h='';
+    h+=sec('Formas no personales',tab(['Forma','Abaren'],[['Infinitivo',inf],['Gerundio',r+'nd'],['Participio',part]]),true);
+    h+=sec('Presente',tab(['Persona','Forma'],P(['e','st','t','en','t','en'])),true);
+    h+=sec('Pasado simple','<p>Forma invariable para todas las personas: <b>'+pas+'</b>.</p><p>Pasado compuesto: zulfen + infinitivo + -ht. Pluscuamperfecto: zulfenht + infinitivo + -ht.</p>');
+    h+=sec('Futuro',tab(['Persona','Analítico','Contraído'],PER.map(function(p,i){return [p,nir[i]+' '+inf,r+(FUT[e.id]?'':'nir')+['e','st','t','en','t','en'][i]]})).replace(/<td>(.*?)<\/td><td>(.*?)<\/td><td>(.*?)<\/td>/g,'<td>$1</td><td>$2</td><td>$3</td>'));
+    h+=sec('Condicional','<p>Partícula + infinitivo: kon, mut, wol, solt, dor, mog, vurd. Ejemplo: <b>kon '+inf+'</b>.</p><p>Condicional del pasado: zolf + participio.</p>');
+    h+=sec('Imperativo',tab(['Persona','Forma'],[['ow',r+'e'],['ijl',r+'t']])+'<p>Prohibición: ne delante del verbo. Invitación: atza + infinitivo.</p>');
+    h+=sec('Continuo',tab(['Persona','Presente continuo','Pasado continuo'],PER.map(function(p,i){return [p,ser[i]+' '+r+'nd',(i<1?'ghort':'ghort')+' '+r+'nd']})));
+    var T=[['aw','ewd','ig','owm','ujt','ahn'],['ol','ehs','uf','ajm','ewt','ugn'],['ond','ehm','aft','ilp','uwd','ebn'],['orn','ajl','ihr','owt','ehp','umb']];
+    h+=sec('Imperfecto y subjuntivo',tab(['Persona','Imperfecto','Subj. presente','Subj. imperfecto','Subj. futuro'],PER.map(function(p,i){return [p,r+T[0][i],r+T[1][i],r+T[2][i],r+T[3][i]]})));
+    return h;
+  }
+  function enlaces(ids){return '<span class="v">'+ids.map(function(i){var x=IDX[i];return x?'<a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a>':''}).filter(Boolean).join(', ')+'</span>'}
+  function raizPag(key){
+    var g=RAIZ[key];if(!g){location.hash='#inicio';return false}
+    $('e-ab').textContent=key;$('e-neo').hidden=true;$('e-pron').hidden=true;
+    $('e-cat').textContent='raíz';$('e-def').textContent='';
+    var h=filaE('Formas','<span></span>');
+    h+=g.map(function(x){return '<div class="fila"><a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a> <span>— '+esc(x.cat)+' · '+esc(x.es)+'</span></div>'}).join('');
+    $('e-filas').innerHTML=h;
+    var ev=g.filter(conjOK)[0];
+    $('e-conj').innerHTML=ev?conj(ev):'';
+    document.title=key+' · Diccionario oficial del abaren';
+    return true;
+  }
+
   var AUD=null;
   /* entrada */
   function filaE(l,v){return '<div class="fila"><b>'+l+'</b>'+v+'</div>'}
@@ -445,7 +493,11 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     if(ar)h+=filaE('Arcaísmos','<span class="v">'+ar.map(function(x){return '<a class="v" href="#e-'+x.id+'">'+esc(x.ab)+'</a>'}).join(', ')+'</span>');
     if(e.tipo)h+=filaE('Tipo','<span class="v">'+esc(e.tipo)+'</span>');
     if(e.nota)h+=filaE('Nota','<span>'+esc(e.nota)+'</span>');
+    var rk=raizKey(e);if(RAIZ[rk])h+=filaE('Raíz','<a class="v" href="#r-'+encodeURIComponent(rk)+'">'+esc(rk)+'</a>');
+    if(e.sin)h+=filaE('Sinónimos',enlaces(e.sin));
+    if(e.opu)h+=filaE('Opuestos',enlaces(e.opu));
     $('e-filas').innerHTML=h;
+    $('e-conj').innerHTML=conjOK(e)?conj(e):'';
     document.title=e.ab+' · Diccionario oficial del abaren';
     return true;
   }
@@ -455,6 +507,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
     var h=location.hash||'#inicio',id='inicio',m;
     if(h==='#reglas'){id='reglas';document.title='Reglas · Diccionario oficial del abaren'}
     else if(h==='#morfologia'){id='morf';document.title='Morfología · Diccionario oficial del abaren'}
+    else if(/^#r-/.test(h)){if(!D.length)return;if(raizPag(decodeURIComponent(h.slice(3))))id='entrada'}
     else if(/^#e-/.test(h)){if(!D.length)return;if(entrada(h.slice(3)))id='entrada'}
     else if((m=/^#l-([a-z])$/.exec(h))){if(!D.length)return;letraPag(m[1]);id='letra'}
     if(id==='inicio')document.title='Diccionario oficial del abaren';
@@ -464,8 +517,8 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1490782').then(function(r){return r.json()}).then(function(j){
-    D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
+  fetch('data.json?v=1490784').then(function(r){return r.json()}).then(function(j){
+    D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){var k=raizKey(e);(RAIZ[k]=RAIZ[k]||[]).push(e)}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
 })();
