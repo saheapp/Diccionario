@@ -373,7 +373,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
       pb.onclick=function(){
         try{
           if(AUD){AUD.pause()}
-          AUD=new Audio('audio/'+e.id+'.mp3');pb.classList.add('suena');
+          AUD=new Audio('audio/'+e.id+'.mp3?v=1');pb.classList.add('suena');
           AUD.onended=AUD.onerror=function(){pb.classList.remove('suena')};
           var p=AUD.play();if(p&&p.catch)p.catch(function(){pb.classList.remove('suena')});
         }catch(x){pb.classList.remove('suena')}
@@ -408,7 +408,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1490778').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     pintaAlfa();vista();
   }).catch(function(){$('res').innerHTML='<p class="nota">No se pudieron cargar las entradas. Recarga la página.</p>'});
