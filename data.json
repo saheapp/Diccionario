@@ -158,6 +158,7 @@
 {"id": "fulk", "ab": "fulk", "es": "lleno", "cat": "adj.", "vol": "IV", "sec": "Adjetivos y adverbios"},
 {"id": "fulot", "ab": "Fulot", "es": "audífono", "cat": "sust. m.", "art": "ta", "vol": "VII", "sec": "Objetos y ropa"},
 {"id": "fustap", "ab": "Fustap", "es": "humo", "cat": "sust. m.", "art": "ta", "vol": "VII", "sec": "Drogas"},
+{"id": "fuult", "ab": "fuult", "es": "sucio", "cat": "adj.", "vol": "IV", "sec": "Adjetivos y adverbios"},
 {"id": "gaen", "ab": "gaen-", "es": "anti-", "cat": "prefijo", "vol": "IV", "sec": "Vocabulario político"},
 {"id": "gailcor", "ab": "Gailcor", "es": "cumbre", "cat": "sust. m.", "art": "ta", "vol": "VII", "sec": "Estado y pueblos"},
 {"id": "gamelcar", "ab": "Gamelcar", "es": "cooperativa", "cat": "sust. m.", "art": "ta", "vol": "VII", "sec": "Economía"},
