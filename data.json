@@ -399,5 +399,6 @@
 {"id": "demokrat", "ab": "Demokrat", "afi": "ðɛɱok͡xɾɐt͡θ", "es": "democracia", "cat": "sust. m.", "def": "Sistema de gobierno en el que el pueblo elige a sus gobernantes.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "gudrat", "ab": "Gudrat", "afi": "ɢɯðɾɐt͡θ", "es": "ejército", "cat": "sust. m.", "def": "Conjunto de fuerzas armadas de un país.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "berkeraburem", "ab": "Berkeraburem", "afi": "βɛɾk͡xɛɾɐβɯɾɛɱ", "es": "proteger", "cat": "verbo", "def": "Cuidar algo o a alguien para que no sufra daño.", "pas": "berkeraburemht", "vol": "Nuevo", "sec": "Estado, ley y administración", "der": "berker"},
-{"id": "rumtaburem", "ab": "Rumtaburem", "afi": "ɾɯɱt͡θɐβɯɾɛɱ", "es": "explorar", "cat": "verbo", "def": "Recorrer un lugar para conocerlo.", "pas": "rumtaburemht", "vol": "Nuevo", "sec": "Estado, ley y administración", "der": "rumt"}
+{"id": "rumtaburem", "ab": "Rumtaburem", "afi": "ɾɯɱt͡θɐβɯɾɛɱ", "es": "explorar", "cat": "verbo", "def": "Recorrer un lugar para conocerlo.", "pas": "rumtaburemht", "vol": "Nuevo", "sec": "Estado, ley y administración", "der": "rumt"},
+{"id": "lostel", "ab": "Lostel", "afi": "ɭoʂt͡θɛɭ", "es": "impuesto", "cat": "sust. f.", "def": "Pago obligatorio que se entrega al Estado.", "art": "sa", "vol": "Nuevo", "sec": "Estado, ley y administración"}
 ]
