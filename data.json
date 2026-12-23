@@ -173,5 +173,21 @@
 {"id": "mistrig", "ab": "Mistrig", "afi": "ɱʉʂt͡θɾʉɡ", "es": "niebla", "cat": "sust. f.", "def": "Nube baja que toca el suelo y reduce la vista.", "art": "sa", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "naiht", "ab": "Naiht", "afi": "ɴɐʉht͡θ", "es": "noche", "cat": "sust. m.", "def": "Periodo de oscuridad entre el atardecer y el amanecer.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "negwintr", "ab": "Negwintr", "afi": "ɴɛɡwʉɴt͡θɾ", "es": "invierno", "cat": "sust. m.", "def": "Estación más fría del año.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
-{"id": "udasimar", "ab": "Udasimar", "afi": "ɯðɐsʉɱɐɾ", "es": "verano", "cat": "sust. m.", "def": "Estación más cálida del año.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"}
+{"id": "udasimar", "ab": "Udasimar", "afi": "ɯðɐsʉɱɐɾ", "es": "verano", "cat": "sust. m.", "def": "Estación más cálida del año.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
+{"id": "apatta", "ab": "Apatta", "afi": "ɐp͡ɸɐt͡θɐ", "es": "padre", "cat": "sust.", "def": "Hombre que tiene uno o más hijos.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "amatta", "ab": "Amatta", "afi": "ɐɱɐt͡θɐ", "es": "madre", "cat": "sust.", "def": "Mujer que tiene uno o más hijos.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "fiseme", "ab": "Fiseme", "afi": "ɸʉsɛɱɛ", "es": "hijo", "cat": "sust.", "def": "Persona respecto de sus padres.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "brofibre", "ab": "Brofibre", "afi": "βɾoɸʉβɾɛ", "es": "hermano", "cat": "sust.", "def": "Persona que tiene los mismos padres que otra.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "pageaito", "ab": "Pageaito", "afi": "p͡ɸɐɡɛɐʉt͡θo", "es": "abuelo", "cat": "sust.", "def": "Padre del padre o de la madre de una persona.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "osafabi", "ab": "Osafabi", "afi": "osɐɸɐβʉ", "es": "tío", "cat": "sust.", "def": "Hermano del padre o de la madre de una persona.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "sibnef", "ab": "Sibnef", "afi": "sʉβɴɛɸ", "es": "primo", "cat": "sust.", "def": "Hijo del tío o de la tía de una persona.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "egtfero", "ab": "Egtfero", "afi": "ɛɡt͡θɸɛɾo", "es": "esposo", "cat": "sust.", "def": "Persona unida a otra en matrimonio.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "barnhaur", "ab": "Barnhaur", "afi": "βɐɾɴhɐɯɾ", "es": "niño", "cat": "sust.", "def": "Persona de corta edad.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "frifron", "ab": "Frifron", "afi": "ɸɾʉɸɾoɴ", "es": "amigo", "cat": "sust.", "def": "Persona con la que se tiene afecto y confianza.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "etsalen", "ab": "Etsalen", "afi": "ɛt͡θsɐɭɛɴ", "es": "enemigo", "cat": "sust.", "def": "Persona contraria a otra o que le desea mal.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "ausobuor", "ab": "Ausobuor", "afi": "ɐɯsoβɯoɾ", "es": "vecino", "cat": "sust.", "def": "Persona que vive cerca de otra.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "gasbeneg", "ab": "Gasbeneg", "afi": "ɢɐsβɛɴɛɡ", "es": "huésped", "cat": "sust.", "def": "Persona alojada en casa ajena.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "fremjem", "ab": "Fremjem", "afi": "ɸɾɛɱiɛɱ", "es": "forastero", "cat": "sust.", "def": "Persona que viene de fuera del lugar.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "lagtars", "ab": "Lagtars", "afi": "ɭɐɡt͡θɐɾs", "es": "compañero", "cat": "sust.", "def": "Persona que acompaña a otra o comparte con ella una actividad.", "vol": "Nuevo", "sec": "Familia y relaciones"},
+{"id": "gidesob", "ab": "Gidesob", "afi": "ɡʉðɛsoβ", "es": "aliado", "cat": "sust.", "def": "Persona o grupo unido a otro con un fin común.", "vol": "Nuevo", "sec": "Familia y relaciones"}
 ]
