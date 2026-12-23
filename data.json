@@ -1,1 +1,18 @@
-[]
+[
+{"id": "gebagin", "ab": "Gebagin", "afi": "ɡɛβɐɡʉɴ", "es": "mando, orden", "cat": "sust. m.", "def": "Disposición que una persona con autoridad da para que se cumpla algo.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
+{"id": "gebaginaburem", "ab": "Gebaginaburem", "afi": "ɡɛβɐɡʉɴɐβɯɾɛɱ", "es": "mandar", "cat": "verbo", "def": "Dar una orden para que algo se haga.", "pas": "gebaginaburemht", "vol": "Nuevo", "sec": "Social", "der": "gebagin"},
+{"id": "hilgun", "ab": "Hilgun", "afi": "hʉɭɢɯɴ", "es": "ayuda", "cat": "sust. m.", "def": "Apoyo que se da a alguien para que logre algo.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
+{"id": "hilgunaburem", "ab": "Hilgunaburem", "afi": "hʉɭɢɯɴɐβɯɾɛɱ", "es": "ayudar", "cat": "verbo", "def": "Dar apoyo a alguien para que logre algo.", "pas": "hilgunaburemht", "vol": "Nuevo", "sec": "Social", "der": "hilgun"},
+{"id": "stauitel", "ab": "Stauitel", "afi": "ʂt͡θɐɯʉt͡θɛɭ", "es": "juicio", "cat": "sust. f.", "def": "Decisión que se toma tras examinar un asunto o a una persona.", "art": "sa", "vol": "Nuevo", "sec": "Social"},
+{"id": "stauitelaburem", "ab": "Stauitelaburem", "afi": "ʂt͡θɐɯʉt͡θɛɭɐβɯɾɛɱ", "es": "juzgar", "cat": "verbo", "def": "Examinar un asunto y decidir sobre él.", "pas": "stauitelaburemht", "vol": "Nuevo", "sec": "Social", "der": "stauitel"},
+{"id": "betgild", "ab": "Betgild", "afi": "βɛt͡θɡʉɭð", "es": "pago", "cat": "sust. f.", "def": "Entrega de dinero a cambio de algo o para cumplir una deuda.", "art": "sa", "vol": "Nuevo", "sec": "Social"},
+{"id": "betgildaburem", "ab": "Betgildaburem", "afi": "βɛt͡θɡʉɭðɐβɯɾɛɱ", "es": "pagar", "cat": "verbo", "def": "Entregar dinero a cambio de algo o por una deuda.", "pas": "betgildaburemht", "vol": "Nuevo", "sec": "Social", "der": "betgild"},
+{"id": "bugeros", "ab": "Bugeros", "afi": "βɯɡɛɾos", "es": "compra", "cat": "sust. m.", "def": "Adquisición de algo a cambio de dinero.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
+{"id": "bugerosaburem", "ab": "Bugerosaburem", "afi": "βɯɡɛɾosɐβɯɾɛɱ", "es": "comprar", "cat": "verbo", "def": "Adquirir algo a cambio de dinero.", "pas": "bugerosaburemht", "vol": "Nuevo", "sec": "Social", "der": "bugeros"},
+{"id": "saldela", "ab": "Saldela", "afi": "sɐɭðɛɭɐ", "es": "venta", "cat": "sust. n.", "def": "Entrega de algo a otra persona a cambio de dinero.", "art": "na", "vol": "Nuevo", "sec": "Social"},
+{"id": "saldelaburem", "ab": "Saldelaburem", "afi": "sɐɭðɛɭɐβɯɾɛɱ", "es": "vender", "cat": "verbo", "def": "Entregar algo a otra persona a cambio de dinero.", "pas": "saldelaburemht", "vol": "Nuevo", "sec": "Social", "der": "saldela"},
+{"id": "gaumor", "ab": "Gaumor", "afi": "ɢɐɯɱoɾ", "es": "guarda, custodia", "cat": "sust. m.", "def": "Cuidado y vigilancia de algo para que no se pierda ni se dañe.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
+{"id": "gaumoraburem", "ab": "Gaumoraburem", "afi": "ɢɐɯɱoɾɐβɯɾɛɱ", "es": "guardar", "cat": "verbo", "def": "Cuidar algo y mantenerlo a salvo.", "pas": "gaumoraburemht", "vol": "Nuevo", "sec": "Social", "der": "gaumor"},
+{"id": "harboga", "ab": "Harboga", "afi": "hɐɾβoɢɐ", "es": "lucha", "cat": "sust. n.", "def": "Enfrentamiento entre dos partes que intentan vencerse.", "art": "na", "vol": "Nuevo", "sec": "Social"},
+{"id": "harbogaburem", "ab": "Harbogaburem", "afi": "hɐɾβoɢɐβɯɾɛɱ", "es": "luchar", "cat": "verbo", "def": "Enfrentarse a alguien o a algo para vencerlo.", "pas": "harbogaburemht", "vol": "Nuevo", "sec": "Social", "der": "harboga"}
+]
