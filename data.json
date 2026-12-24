@@ -1765,7 +1765,7 @@
 {"id": "klient", "ab": "Klient", "afi": "k͡xɭʉɛɴt͡θ", "es": "cliente", "cat": "sust. m.", "def": "Persona que compra o usa los servicios de un negocio.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
 {"id": "nesglet", "ab": "Nesglet", "afi": "ɴɛsɡɭɛt͡θ", "es": "negocio", "cat": "sust. m.", "def": "Actividad o local en que se comercia para obtener ganancia.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
 {"id": "jegart", "ab": "Jegart", "afi": "iɛɢɐɾt͡θ", "es": "boleto", "cat": "sust. m.", "def": "Papel o ficha que da derecho a entrar o a viajar.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
-{"id": "bikart", "ab": "Bikart", "afi": "βʉk͡xɐɾt͡θ", "es": "billete", "cat": "sust. m.", "def": "Papel moneda emitido por un banco.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
+{"id": "bikart", "ab": "Bikart", "afi": "βʉk͡xɐɾt͡θ", "es": "billete (de viaje o entrada)", "cat": "sust. m.", "def": "Papel o tarjeta que da derecho a viajar o a entrar a un lugar.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
 {"id": "terpiet", "ab": "Terpiet", "afi": "t͡θɛɾp͡ɸʉɛt͡θ", "es": "proyecto", "cat": "sust. m.", "def": "Plan ideado para hacer algo.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
 {"id": "erabalmem", "ab": "Erabalmem", "afi": "ɛɾɐβɐɭɱɛɱ", "es": "emplear", "cat": "verbo", "def": "Usar algo o a alguien para un fin; dar ocupación a alguien.", "pas": "erabalmemht", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
 {"id": "lasabrem", "ab": "Lasabrem", "afi": "ɭɐsɐβɾɛɱ", "es": "vacar", "cat": "verbo", "def": "Estar libre de trabajo o de obligaciones.", "pas": "lasabremht", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
@@ -1775,5 +1775,13 @@
 {"id": "andortabum", "ab": "Andortabum", "afi": "ɐɴðoɾt͡θɐβɯɱ", "es": "profesión", "cat": "sust. m.", "def": "Actividad habitual que una persona ejerce y por la que recibe una remuneración.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "andortem"},
 {"id": "sashtilan", "ab": "Sashtilan", "afi": "sɐʃt͡θʉɭɐɴ", "es": "salario", "cat": "sust. m.", "def": "Pago regular que recibe un trabajador por su trabajo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sasht"},
 {"id": "newurnegem", "ab": "Newurnegem", "afi": "ɴɛwɯɾɴɛɡɛɱ", "es": "descansar", "cat": "verbo", "def": "Cesar en el trabajo para reponer fuerzas.", "pas": "newurnegemht", "vol": "Nuevo", "sec": "Derivadas", "der": "wurnegem"},
-{"id": "newurnegabum", "ab": "Newurnegabum", "afi": "ɴɛwɯɾɴɛɢɐβɯɱ", "es": "descanso", "cat": "sust. m.", "def": "Pausa en el trabajo o en la actividad.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "newurnegem"}
+{"id": "newurnegabum", "ab": "Newurnegabum", "afi": "ɴɛwɯɾɴɛɢɐβɯɱ", "es": "descanso", "cat": "sust. m.", "def": "Pausa en el trabajo o en la actividad.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "newurnegem"},
+{"id": "biljeg", "ab": "Biljeg", "afi": "βʉɭiɛɡ", "es": "billete (de dinero)", "cat": "sust. f.", "def": "Papel moneda emitido por un banco.", "art": "sa", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
+{"id": "gabatur", "ab": "Gabatur", "afi": "ɢɐβɐt͡θɯɾ", "es": "natura", "cat": "sust. m.", "def": "Origen y fuerza que produce y gobierna lo que existe.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
+{"id": "dombuin", "ab": "Dombuin", "afi": "ðoɱβɯʉɴ", "es": "colina", "cat": "sust. m.", "def": "Elevación del terreno menor que una montaña.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
+{"id": "silisar", "ab": "Silisar", "afi": "sʉɭʉsɐɾ", "es": "estrella", "cat": "sust. m.", "def": "Astro que brilla con luz propia en el cielo.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
+{"id": "ortsibar", "ab": "Ortsibar", "afi": "oɾt͡θsʉβɐɾ", "es": "arcoíris", "cat": "sust. m.", "def": "Arco de colores que aparece en el cielo cuando brilla el sol durante la lluvia.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
+{"id": "bermendos", "ab": "Bermendos", "afi": "βɛɾɱɛɴðos", "es": "montaña", "cat": "sust. m.", "def": "Gran elevación natural del terreno.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "bermendi"},
+{"id": "gabaturasp", "ab": "Gabaturasp", "afi": "ɢɐβɐt͡θɯɾɐsp͡ɸ", "es": "natural", "cat": "adj.", "def": "Perteneciente a la naturaleza o conforme a ella.", "vol": "Nuevo", "sec": "Derivadas", "der": "gabatur"},
+{"id": "gabaturaspulep", "ab": "Gabaturaspulep", "afi": "ɢɐβɐt͡θɯɾɐsp͡ɸɯɭɛp͡ɸ", "es": "naturaleza", "cat": "sust. m.", "def": "Conjunto de todo lo que existe sin intervención humana.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gabaturasp"}
 ]
