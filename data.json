@@ -1605,10 +1605,10 @@
 {"id": "klet", "ab": "Klet", "afi": "k͡xɭɛt͡θ", "es": "bajo", "cat": "preposición", "def": "Rige adesivo si indica posición y acusativo si indica movimiento.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "dral", "ab": "Dral", "afi": "ðɾɐɭ", "es": "sobre, por encima de", "cat": "preposición", "def": "Rige adesivo si indica posición y acusativo si indica movimiento.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "gort", "ab": "Gort", "afi": "ɢoɾt͡θ", "es": "entre", "cat": "preposición", "def": "Rige adesivo si indica posición y acusativo si indica movimiento.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "torven", "ab": "Torven", "afi": "t͡θoɾvɛɴ", "es": "ser", "cat": "auxiliar", "def": "Indica cómo es alguien o algo. Presente: torve, torvst, torvt, torven; pasado: ghort; participio: gharvun; futuro: shael-. Irregular.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "olmen", "ab": "Olmen", "afi": "oɭɱɛɴ", "es": "estar", "cat": "auxiliar", "def": "Indica cómo se encuentra alguien o algo, o dónde está. Regular.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "zulfen", "ab": "Zulfen", "afi": "tsɯɭɸɛɴ", "es": "tener, haber", "cat": "auxiliar", "def": "Expresa la posesión y forma el pasado compuesto; su forma de condicional pasado es zolf, invariable.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "nirgen", "ab": "Nirgen", "afi": "ɴʉɾɡɛɴ", "es": "verbo auxiliar de futuro", "cat": "auxiliar", "def": "Forma el futuro analítico con el infinitivo.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "torven", "ab": "Torven", "afi": "t͡θoɾvɛɴ", "es": "ser", "cat": "verbo", "def": "Indica cómo es alguien o algo. Presente: torve, torvst, torvt, torven; pasado: ghort; participio: gharvun; futuro: shael-. Irregular.", "pas": "ghort", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "olmen", "ab": "Olmen", "afi": "oɭɱɛɴ", "es": "estar", "cat": "verbo", "def": "Indica cómo se encuentra alguien o algo, o dónde está. Regular.", "pas": "olmenht", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "zulfen", "ab": "Zulfen", "afi": "tsɯɭɸɛɴ", "es": "tener, haber", "cat": "verbo", "def": "Expresa la posesión y forma el pasado compuesto; su forma de condicional pasado es zolf, invariable.", "pas": "hevt", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "nirgen", "ab": "Nirgen", "afi": "ɴʉɾɡɛɴ", "es": "verbo auxiliar de futuro", "cat": "verbo", "def": "Forma el futuro analítico con el infinitivo.", "pas": "norgt", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "kona", "ab": "Kona", "afi": "k͡xoɴɐ", "es": "poder", "cat": "modal", "def": "Modal; acompaña a un infinitivo y no se conjuga.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "muta", "ab": "Muta", "afi": "ɱɯt͡θɐ", "es": "deber (obligación)", "cat": "modal", "def": "Modal; acompaña a un infinitivo y no se conjuga.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "sola", "ab": "Sola", "afi": "soɭɐ", "es": "deber (norma)", "cat": "modal", "def": "Modal; acompaña a un infinitivo y no se conjuga.", "vol": "Nuevo", "sec": "Gramática"},
@@ -1630,5 +1630,8 @@
 {"id": "diaz", "ab": "Diaz", "afi": "ðʉɐts", "es": "entre (división)", "cat": "operación", "def": "Se reserva para la operación; las fracciones se forman con fon.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "virkant", "ab": "Virkant", "afi": "vʉɾk͡xɐɴt͡θ", "es": "al cuadrado", "cat": "operación", "def": "Al cuadrado.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "wortl", "ab": "Wortl", "afi": "woɾt͡θɭ", "es": "raíz cuadrada de", "cat": "operación", "def": "Va seguida de fon.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "thridum", "ab": "Thridum", "afi": "t͡θhɾʉðɯɱ", "es": "un tercio", "cat": "sust.", "def": "Fracción 1/3.", "vol": "Nuevo", "sec": "Gramática"}
+{"id": "thridum", "ab": "Thridum", "afi": "t͡θhɾʉðɯɱ", "es": "un tercio", "cat": "sust.", "def": "Fracción 1/3.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "pelden", "ab": "Pelden", "afi": "p͡ɸɛɭðɛɴ", "es": "ir", "cat": "verbo", "def": "Desplazarse de un lugar a otro alejándose del hablante. Futuro con raíz propia: faer- (faere, faerst…).", "pas": "peldenht", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "okren", "ab": "Okren", "afi": "ok͡xɾɛɴ", "es": "venir", "cat": "verbo", "def": "Desplazarse hacia el hablante. Futuro con raíz propia: kum- (kume, kumst…).", "pas": "okrenht", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "merten", "ab": "Merten", "afi": "ɱɛɾt͡θɛɴ", "es": "hacer", "cat": "verbo", "def": "Realizar o producir algo. Futuro con raíz propia: doar- (doare, doarst…).", "pas": "mertenht", "vol": "Nuevo", "sec": "Gramática"}
 ]

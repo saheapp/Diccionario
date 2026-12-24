@@ -422,7 +422,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   function raizKey(e){var a=e.ab.toLowerCase();if(e.cat==='verbo'&&/(en|em)$/.test(a))return a.slice(0,-2);return a}
   var NOCONJ={nirgen:1,reinem:1};
   var FUT={torven:'shael',zulfen:'hevn',pelden:'faer',okren:'kum',merten:'doar'};
-  var OVR={torven:{pas:'ghort',part:'gharvun'}};
+  var OVR={torven:{pas:'ghort',part:'gharvun'},zulfen:{pas:'hevt',part:'hovlen'},nirgen:{pas:'norgt',part:'norgten'}};
   function conjOK(e){return e.cat==='verbo'&&/(en|em)$/.test(e.ab)&&!NOCONJ[e.id]}
   var PER=['un','ow','ar, ed, fo','wos','ijl','jull, julla, julle'];
   function tab(cab,filas){
@@ -522,7 +522,7 @@ h1.t{font-size:2.15rem;margin:.1rem 0 .4rem}
   }
   window.addEventListener('hashchange',vista);
   aplDir();
-  fetch('data.json?v=1491958').then(function(r){return r.json()}).then(function(j){
+  fetch('data.json?v=1491959').then(function(r){return r.json()}).then(function(j){
     D=j;j.forEach(function(e){IDX[e.id]=e;if(e.cat!=='arcaísmo'){}if(e.cat!=='arcaísmo')BYAB[e.ab.toLowerCase()]=e;if(e.ref){(ARC[e.ref.toLowerCase()]=ARC[e.ref.toLowerCase()]||[]).push(e)}});
     j.forEach(function(e){if(e.cat!=='arcaísmo'){var k=raizKey(baseE(e));(RAIZ[k]=RAIZ[k]||[]).push(e)}});
     Object.keys(RAIZ).forEach(function(k){if(RAIZ[k].length<2)delete RAIZ[k];else RAIZ[k].sort(function(a,b){return (a.der?1:0)-(b.der?1:0)})});
