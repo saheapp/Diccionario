@@ -1473,6 +1473,15 @@
 {"id": "hekun", "ab": "Hekun", "afi": "hɛk͡xɯɴ", "es": "cien", "cat": "numeral", "def": "Cien; con un multiplicador forma las centenas.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "kilam", "ab": "Kilam", "afi": "k͡xʉɭɐɱ", "es": "mil", "cat": "numeral", "def": "Mil; con un multiplicador forma los millares.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "sharmir", "ab": "Sharmir", "afi": "ʃɐɾɱʉɾ", "es": "millón", "cat": "numeral", "def": "Un millón; se escribe aparte del multiplicador.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "komma", "ab": "Komma", "afi": "k͡xoɱɐ", "es": "coma decimal", "cat": "sust.", "def": "Separa la parte entera de los decimales.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "ekkhekun", "ab": "Ekkhekun", "afi": "ɛk͡xhɛk͡xɯɴ", "es": "por ciento", "cat": "sust.", "def": "Porcentaje; va tras el número.", "vol": "Nuevo", "sec": "Gramática"}
+{"id": "ekkhekun", "ab": "Ekkhekun", "afi": "ɛk͡xhɛk͡xɯɴ", "es": "por ciento", "cat": "sust.", "def": "Porcentaje; va tras el número.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "essetal", "ab": "Essetal", "afi": "ɛsɛt͡θɐɭ", "es": "coma", "cat": "sust. f.", "def": "Signo de pausa breve y de enumeración; separa también la parte entera de los decimales.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "ponstis", "ab": "Ponstis", "afi": "p͡ɸoɴʂt͡θʉs", "es": "punto", "cat": "sust. m.", "def": "Signo que marca el final de la oración.", "art": "ta", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "sunstel", "ab": "Sunstel", "afi": "sɯɴʂt͡θɛɭ", "es": "punto y coma", "cat": "sust. f.", "def": "Signo de pausa media.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "aurbemut", "ab": "Aurbemut", "afi": "ɐɯɾβɛɱɯt͡θ", "es": "dos puntos", "cat": "sust. m.", "def": "Signo que introduce una lista o una explicación.", "art": "ta", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "fraigal", "ab": "Fraigal", "afi": "ɸɾɐʉɢɐɭ", "es": "signo de interrogación", "cat": "sust. f.", "def": "Signo que marca la pregunta; solo se escribe al cierre.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "oltarid", "ab": "Oltarid", "afi": "oɭt͡θɐɾʉð", "es": "signo de exclamación", "cat": "sust. f.", "def": "Signo que marca la exclamación; solo se escribe al cierre.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "jarstil", "ab": "Jarstil", "afi": "iɐɾʂt͡θʉɭ", "es": "puntos suspensivos", "cat": "sust. f.", "def": "Signo que marca la suspensión.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "idaipan", "ab": "Idaipan", "afi": "ʉðɐʉp͡ɸɐɴ", "es": "comillas", "cat": "sust. m.", "def": "Signos que encierran citas y expresiones destacadas.", "art": "ta", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "sarheaj", "ab": "Sarheaj", "afi": "sɐɾhɛɐi", "es": "paréntesis", "cat": "sust. f.", "def": "Signos que encierran aclaraciones.", "art": "sa", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "strepmar", "ab": "Strepmar", "afi": "ʂt͡θɾɛp͡ɸɱɐɾ", "es": "raya", "cat": "sust. m.", "def": "Signo que marca el diálogo y el cambio de tema.", "art": "ta", "vol": "Nuevo", "sec": "Gramática"}
 ]
