@@ -1943,5 +1943,15 @@
 {"id": "bestaburem", "ab": "Bestaburem", "afi": "βɛʂt͡θɐβɯɾɛɱ", "es": "toser", "cat": "verbo", "def": "Tener tos o expulsar aire con tos.", "pas": "bestaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "bestus"},
 {"id": "heirgabum", "ab": "Heirgabum", "afi": "hɛʉɾɢɐβɯɱ", "es": "operación", "cat": "sust. m.", "def": "Intervención médica en la que se opera el cuerpo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heirgem"},
 {"id": "galdtaburouf", "ab": "Galdtaburouf", "afi": "ɢɐɭðt͡θɐβɯɾoɯɸ", "es": "resfriado", "cat": "sust. f.", "def": "Enfermedad leve de las vías respiratorias causada por el frío o un virus.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "galdots"},
-{"id": "haeltaburabum", "ab": "Haeltaburabum", "afi": "hɐɛɭt͡θɐβɯɾɐβɯɱ", "es": "cura", "cat": "sust. m.", "def": "Tratamiento con el que se sana una enfermedad o una herida.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "haeltaburem"}
+{"id": "haeltaburabum", "ab": "Haeltaburabum", "afi": "hɐɛɭt͡θɐβɯɾɐβɯɱ", "es": "cura", "cat": "sust. m.", "def": "Tratamiento con el que se sana una enfermedad o una herida.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "haeltaburem"},
+{"id": "margofujar", "ab": "Margofujar", "afi": "ɱɐɾɢoɸɯiɐɾ", "es": "pintor", "cat": "sust.", "def": "Persona que pinta, por oficio o por arte.", "vol": "Nuevo", "sec": "Derivadas", "der": "margofikem"},
+{"id": "andortujar", "ab": "Andortujar", "afi": "ɐɴðoɾt͡θɯiɐɾ", "es": "profesor", "cat": "sust.", "def": "Persona que enseña una materia como profesión.", "vol": "Nuevo", "sec": "Derivadas", "der": "andortem"},
+{"id": "farmakodw", "ab": "Farmakodw", "afi": "ɸɐɾɱɐk͡xoðw", "es": "farmacéutico", "cat": "sust.", "def": "Persona que prepara y vende medicamentos.", "vol": "Nuevo", "sec": "Derivadas", "der": "farmaken"},
+{"id": "taxewol", "ab": "Taxewol", "afi": "t͡θɐʂɛwoɭ", "es": "taxista", "cat": "sust.", "def": "Persona que conduce un taxi.", "vol": "Nuevo", "sec": "Derivadas", "der": "taxi"},
+{"id": "suhaldodw", "ab": "Suhaldodw", "afi": "sɯhɐɭðoðw", "es": "cocinero", "cat": "sust.", "def": "Persona que cocina por oficio.", "vol": "Nuevo", "sec": "Derivadas", "der": "suhalde"},
+{"id": "preratodw", "ab": "Preratodw", "afi": "p͡ɸɾɛɾɐt͡θoðw", "es": "barrendero", "cat": "sust.", "def": "Persona que barre las calles por oficio.", "vol": "Nuevo", "sec": "Derivadas", "der": "prerat"},
+{"id": "meglejam", "ab": "Meglejam", "afi": "ɱɛɡɭɛiɐɱ", "es": "aprendiz", "cat": "sust.", "def": "Persona que aprende un oficio con otra que lo ejerce.", "vol": "Nuevo", "sec": "Derivadas", "der": "meglerem"},
+{"id": "burhabodw", "ab": "Burhabodw", "afi": "βɯɾhɐβoðw", "es": "capitán", "cat": "sust.", "def": "Persona que manda un barco, un avión o un grupo.", "vol": "Nuevo", "sec": "Derivadas", "der": "burhaub"},
+{"id": "magrodw", "ab": "Magrodw", "afi": "ɱɐɡɾoðw", "es": "mecánico", "cat": "sust.", "def": "Persona que repara y cuida máquinas.", "vol": "Nuevo", "sec": "Derivadas", "der": "mager"},
+{"id": "runnodw", "ab": "Runnodw", "afi": "ɾɯɴoðw", "es": "fontanero", "cat": "sust.", "def": "Persona que instala y repara las tuberías de agua.", "vol": "Nuevo", "sec": "Derivadas", "der": "runna"}
 ]
