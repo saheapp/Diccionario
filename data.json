@@ -101,8 +101,8 @@
 {"id": "lebairf", "ab": "Lebairf", "afi": "ɭɛβɐʉɾɸ", "es": "aire", "cat": "sust. f.", "def": "Mezcla de gases que respiramos y que rodea la Tierra.", "art": "sa", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "stainri", "ab": "Stainri", "afi": "ʂt͡θɐʉɴɾʉ", "es": "piedra", "cat": "sust. n.", "def": "Materia mineral dura y sólida.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "suhafbem", "ab": "Suhafbem", "afi": "sɯhɐɸβɛɱ", "es": "árbol", "cat": "sust. m.", "def": "Planta de tronco leñoso y copa alta.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
-{"id": "napsunin", "ab": "Napsunin", "afi": "ɴɐp͡ɸsɯɴʉɴ", "es": "sol", "cat": "sust. m.", "def": "Astro que da luz y calor a la Tierra.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
-{"id": "ilmoane", "ab": "Ilmoane", "afi": "ʉɭɱoɐɴɛ", "es": "luna", "cat": "sust. n.", "def": "Astro que gira alrededor de la Tierra y brilla de noche.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
+{"id": "napsunin", "ab": "Napsunin", "afi": "ɴɐp͡ɸsɯɴʉɴ", "es": "sol", "cat": "sust. m.", "def": "Astro que da luz y calor a la Tierra.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["sonn"]},
+{"id": "ilmoane", "ab": "Ilmoane", "afi": "ʉɭɱoɐɴɛ", "es": "luna", "cat": "sust. n.", "def": "Astro que gira alrededor de la Tierra y brilla de noche.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["monn"]},
 {"id": "maritsen", "ab": "Maritsen", "afi": "ɱɐɾʉt͡θsɛɴ", "es": "mar", "cat": "sust. m.", "def": "Gran masa de agua salada.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "awafolie", "ab": "Awafolie", "afi": "ɐwɐɸoɭʉɛ", "es": "río", "cat": "sust. n.", "def": "Corriente continua de agua que desemboca en el mar.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "bermendi", "ab": "Bermendi", "afi": "βɛɾɱɛɴðʉ", "es": "monte", "cat": "sust. n.", "def": "Elevación grande y natural del terreno.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
@@ -141,7 +141,7 @@
 {"id": "wohomil", "ab": "Wohomil", "afi": "wohoɱʉɭ", "es": "nube", "cat": "sust. f.", "def": "Masa de gotas de agua que flota en el cielo.", "art": "sa", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "esoeri", "ab": "Esoeri", "afi": "ɛsoɛɾʉ", "es": "lluvia", "cat": "sust. n.", "def": "Agua que cae del cielo en gotas.", "art": "na", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "windiwen", "ab": "Windiwen", "afi": "wʉɴðʉwɛɴ", "es": "viento", "cat": "sust. m.", "def": "Aire que se mueve con fuerza.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
-{"id": "snaelur", "ab": "Snaelur", "afi": "sɴɐɛɭɯɾ", "es": "nieve", "cat": "sust. m.", "def": "Agua helada que cae del cielo en copos blancos.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
+{"id": "snaelur", "ab": "Snaelur", "afi": "sɴɐɛɭɯɾ", "es": "nieve", "cat": "sust. m.", "def": "Agua helada que cae del cielo en copos blancos.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima", "sin": ["sneewer"]},
 {"id": "isot", "ab": "Isot", "afi": "ʉsot͡θ", "es": "hielo", "cat": "sust. m.", "def": "Agua convertida en sólido por el frío.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "toarm", "ab": "Toarm", "afi": "t͡θoɐɾɱ", "es": "tormenta", "cat": "sust. m.", "def": "Perturbación del tiempo con viento fuerte, lluvia y truenos.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
 {"id": "mistrig", "ab": "Mistrig", "afi": "ɱʉʂt͡θɾʉɡ", "es": "niebla", "cat": "sust. f.", "def": "Nube baja que toca el suelo y reduce la vista.", "art": "sa", "vol": "Nuevo", "sec": "Color, luz y clima"},
@@ -1701,5 +1701,8 @@
 {"id": "swafegregul", "ab": "Swafegregul", "afi": "swɐɸɛɡɾɛɢɯɭ", "es": "negrura", "cat": "sust. f.", "def": "Negrura.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "swafegri"},
 {"id": "institutasp", "ab": "Institutasp", "afi": "ʉɴʂt͡θʉt͡θɯt͡θɐsp͡ɸ", "es": "institucional", "cat": "adj.", "def": "Institucional.", "vol": "Nuevo", "sec": "Derivadas", "der": "institut"},
 {"id": "merkatujar", "ab": "Merkatujar", "afi": "ɱɛɾk͡xɐt͡θɯiɐɾ", "es": "mercader", "cat": "sust.", "def": "Mercader.", "vol": "Nuevo", "sec": "Derivadas", "der": "merkat"},
-{"id": "utsagalodw", "ab": "Utsagalodw", "afi": "ɯt͡θsɐɢɐɭoðw", "es": "callejero", "cat": "adj.", "def": "Callejero.", "vol": "Nuevo", "sec": "Derivadas", "der": "utsagal"}
+{"id": "utsagalodw", "ab": "Utsagalodw", "afi": "ɯt͡θsɐɢɐɭoðw", "es": "callejero", "cat": "adj.", "def": "Callejero.", "vol": "Nuevo", "sec": "Derivadas", "der": "utsagal"},
+{"id": "sneewer", "ab": "Sneewer", "afi": "sɴɛwɐː", "es": "nieve", "cat": "sust. m.", "def": "Agua helada que cae del cielo en copos blancos.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima", "sin": ["snaelur"]},
+{"id": "sonn", "ab": "Sonn", "afi": "soɴ", "es": "sol", "cat": "sust. m.", "def": "Astro que da luz y calor a la Tierra.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["napsunin"]},
+{"id": "monn", "ab": "Monn", "afi": "ɱoɴ", "es": "luna", "cat": "sust. m.", "def": "Astro que gira alrededor de la Tierra y brilla de noche.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["ilmoane"]}
 ]
