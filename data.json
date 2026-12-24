@@ -2189,5 +2189,12 @@
 {"id": "nephrasp", "ab": "Nephrasp", "afi": "ɴɛp͡ɸhɾɐsp͡ɸ", "es": "popular", "cat": "adj.", "def": "Relativo al pueblo.", "vol": "Nuevo", "sec": "Derivadas", "der": "nepheri"},
 {"id": "nehfldasp", "ab": "Nehfldasp", "afi": "ɴɛhɸɭðɐsp͡ɸ", "es": "agrícola", "cat": "adj.", "def": "Relativo a la agricultura.", "vol": "Nuevo", "sec": "Derivadas", "der": "nehfuld"},
 {"id": "tuckilan", "ab": "Tuckilan", "afi": "t͡θɯk͡xk͡xʉɭɐɴ", "es": "alimentario", "cat": "adj.", "def": "Relativo a la comida.", "vol": "Nuevo", "sec": "Derivadas", "der": "tuck"},
-{"id": "staltubel", "ab": "Staltubel", "afi": "ʂt͡θɐɭt͡θɯβɛɭ", "es": "acería", "cat": "sust. f.", "def": "Fábrica de acero.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "staalt"}
+{"id": "staltubel", "ab": "Staltubel", "afi": "ʂt͡θɐɭt͡θɯβɛɭ", "es": "acería", "cat": "sust. f.", "def": "Fábrica de acero.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "staalt"},
+{"id": "fellrofir", "ab": "Fellrofir", "afi": "ɸɛɭɾoɸʉɾ", "es": "emergente", "cat": "adj.", "def": "Que emerge o está surgiendo.", "vol": "Nuevo", "sec": "Derivadas", "der": "felalerem"},
+{"id": "mahrewol", "ab": "Mahrewol", "afi": "ɱɐhɾɛwoɭ", "es": "mayorista", "cat": "sust.", "def": "Persona que vende al por mayor.", "vol": "Nuevo", "sec": "Derivadas", "der": "maihor"},
+{"id": "utsglemil", "ab": "Utsglemil", "afi": "ɯt͡θsɡɭɛɱʉɭ", "es": "callejón", "cat": "sust. f.", "def": "Calle estrecha.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "utsagal"},
+{"id": "walbejun", "ab": "Walbejun", "afi": "wɐɭβɛiɯɴ", "es": "emboscada", "cat": "sust. m.", "def": "Ataque por sorpresa desde un lugar oculto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "walbo"},
+{"id": "berkradeb", "ab": "Berkradeb", "afi": "βɛɾk͡xɾɐðɛβ", "es": "proteccionismo", "cat": "sust. f.", "def": "Política que protege la producción propia.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "berkerem"},
+{"id": "rifewar", "ab": "Rifewar", "afi": "ɾʉɸɛwɐɾ", "es": "realidad", "cat": "sust. m.", "def": "Cualidad de lo que es real.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "rief"},
+{"id": "heemagstemm", "ab": "Heemagstemm", "afi": "hɛɱɐɡʂt͡θɛɱ", "es": "altavoz", "cat": "sust. m.", "def": "Aparato que amplifica el sonido.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heemag"}
 ]
