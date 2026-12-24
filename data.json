@@ -1052,5 +1052,11 @@
 {"id": "sutorejurem", "ab": "Sutorejurem", "afi": "sɯt͡θoɾɛiɯɾɛɱ", "es": "olfatear", "cat": "verbo", "def": "Oler con insistencia.", "pas": "sutorejuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "sutor"},
 {"id": "gelababurem", "ab": "Gelababurem", "afi": "ɡɛɭɐβɐβɯɾɛɱ", "es": "apuñalar", "cat": "verbo", "def": "Herir con un cuchillo.", "pas": "gelababuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "gelab"},
 {"id": "deadausifurem", "ab": "Deadausifurem", "afi": "ðɛɐðɐɯsʉɸɯɾɛɱ", "es": "matar", "cat": "verbo", "def": "Quitar la vida.", "pas": "deadausifuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "deadaus"},
-{"id": "usairnetaburem", "ab": "Usairnetaburem", "afi": "ɯsɐʉɾɴɛt͡θɐβɯɾɛɱ", "es": "enviar", "cat": "verbo", "def": "Hacer llegar un mensaje u objeto a un lugar.", "pas": "usairnetaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usairnet"}
+{"id": "usairnetaburem", "ab": "Usairnetaburem", "afi": "ɯsɐʉɾɴɛt͡θɐβɯɾɛɱ", "es": "enviar", "cat": "verbo", "def": "Hacer llegar un mensaje u objeto a un lugar.", "pas": "usairnetaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usairnet"},
+{"id": "ranhsem", "ab": "Ranhsem", "afi": "ɾɐɴhsɛɱ", "es": "cálculo", "cat": "sust. m.", "def": "Operación con números para hallar un resultado.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "ranhsemaburem", "ab": "Ranhsemaburem", "afi": "ɾɐɴhsɛɱɐβɯɾɛɱ", "es": "calcular", "cat": "verbo", "def": "Hallar un resultado con números.", "pas": "ranhsemaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "ranhsem"},
+{"id": "frifeg", "ab": "Frifeg", "afi": "ɸɾʉɸɛɡ", "es": "congelación", "cat": "sust. f.", "def": "Paso de un líquido a hielo por efecto del frío.", "art": "sa", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "frifegaburem", "ab": "Frifegaburem", "afi": "ɸɾʉɸɛɢɐβɯɾɛɱ", "es": "congelar", "cat": "verbo", "def": "Convertir un líquido en hielo por el frío.", "pas": "frifegaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "frifeg"},
+{"id": "samolt", "ab": "Samolt", "afi": "sɐɱoɭt͡θ", "es": "conjunto", "cat": "sust. m.", "def": "Reunión de varias cosas que se consideran juntas.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "samoltaburem", "ab": "Samoltaburem", "afi": "sɐɱoɭt͡θɐβɯɾɛɱ", "es": "juntar", "cat": "verbo", "def": "Poner varias cosas en un mismo conjunto.", "pas": "samoltaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "samolt"}
 ]
