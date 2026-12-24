@@ -1351,5 +1351,8 @@
 {"id": "epelau", "ab": "Epelau", "afi": "ɛp͡ɸɛɭɐɯ", "es": "tibio", "cat": "adj.", "def": "Ni frío ni caliente.", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "barwom", "ab": "Barwom", "afi": "βɐɾwoɱ", "es": "calor", "cat": "sust. m.", "def": "Sensación o temperatura elevada.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "forsutanem", "ab": "Forsutanem", "afi": "ɸoɾsɯt͡θɐɴɛɱ", "es": "arder", "cat": "verbo", "def": "Estar en llamas o consumirse por el fuego.", "pas": "forsutanemht", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "forsutanofir", "ab": "Forsutanofir", "afi": "ɸoɾsɯt͡θɐɴoɸʉɾ", "es": "ardiente", "cat": "adj.", "def": "Que arde o está muy caliente.", "vol": "Nuevo", "sec": "Vocabulario V", "der": "forsutanem"}
+{"id": "forsutanofir", "ab": "Forsutanofir", "afi": "ɸoɾsɯt͡θɐɴoɸʉɾ", "es": "ardiente", "cat": "adj.", "def": "Que arde o está muy caliente.", "vol": "Nuevo", "sec": "Vocabulario V", "der": "forsutanem"},
+{"id": "tif", "ab": "Tif", "afi": "t͡θʉɸ", "es": "mal", "cat": "adv.", "def": "De manera contraria a lo bueno o a lo debido.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "korp", "ab": "Korp", "afi": "k͡xoɾp͡ɸ", "es": "físico (del cuerpo)", "cat": "adj.", "def": "Relativo al cuerpo de una persona o animal.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "fisit", "ab": "Fisit", "afi": "ɸʉsʉt͡θ", "es": "físico (de la naturaleza)", "cat": "adj.", "def": "Relativo a la física y a las leyes de la naturaleza.", "vol": "Nuevo", "sec": "Vocabulario V"}
 ]
