@@ -1929,5 +1929,19 @@
 {"id": "smaar", "ab": "Smaar", "afi": "sɱɐːɾ", "es": "esmeralda", "cat": "sust. m.", "def": "Piedra preciosa de color verde intenso.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "jaad", "ab": "Jaad", "afi": "iɐːð", "es": "jade", "cat": "sust. f.", "def": "Piedra dura, de color verde, usada en joyas y esculturas.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "ruub", "ab": "Ruub", "afi": "ɾɯ̽β", "es": "rubí", "cat": "sust. f.", "def": "Piedra preciosa de color rojo intenso.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
-{"id": "metalt", "ab": "Metalt", "afi": "ɱɛt͡θɐɭt͡θ", "es": "metal", "cat": "sust. m.", "def": "Material brillante que conduce el calor y la electricidad.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"}
+{"id": "metalt", "ab": "Metalt", "afi": "ɱɛt͡θɐɭt͡θ", "es": "metal", "cat": "sust. m.", "def": "Material brillante que conduce el calor y la electricidad.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
+{"id": "leolen", "ab": "Leolen", "afi": "ɭɛoɭɛɴ", "es": "codo", "cat": "sust. m.", "def": "Articulación entre el brazo y el antebrazo.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "husion", "ab": "Husion", "afi": "hɯsʉoɴ", "es": "cadera", "cat": "sust. m.", "def": "Parte del cuerpo donde se une la pierna al tronco.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "tafar", "ab": "Tafar", "afi": "t͡θɐɸɐɾ", "es": "talón", "cat": "sust. m.", "def": "Parte posterior del pie.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "miomaht", "ab": "Miomaht", "afi": "ɱʉoɱɐht͡θ", "es": "músculo", "cat": "sust. m.", "def": "Tejido del cuerpo que se contrae para producir movimiento.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "bestus", "ab": "Bestus", "afi": "βɛʂt͡θɯs", "es": "tos", "cat": "sust. m.", "def": "Expulsión brusca y ruidosa de aire por la boca.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "wundian", "ab": "Wundian", "afi": "wɯɴðʉɐɴ", "es": "moretón", "cat": "sust. m.", "def": "Mancha oscura que sale en la piel tras un golpe.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "leiatr", "ab": "Leiatr", "afi": "ɭɛʉɐt͡θɾ", "es": "médico", "cat": "sust.", "def": "Persona que ejerce la medicina.", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "doktor", "ab": "Doktor", "afi": "ðok͡xt͡θoɾ", "es": "doctor", "cat": "sust.", "def": "Persona con el grado de doctor; también, médico.", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "anapnem", "ab": "Anapnem", "afi": "ɐɴɐp͡ɸɴɛɱ", "es": "respirar", "cat": "verbo", "def": "Tomar y expulsar aire por los pulmones.", "pas": "anapnemht", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "heirgem", "ab": "Heirgem", "afi": "hɛʉɾɡɛɱ", "es": "operar", "cat": "verbo", "def": "Intervenir el cuerpo con instrumentos para curar o corregir algo.", "pas": "heirgemht", "vol": "Nuevo", "sec": "Cuerpo y salud"},
+{"id": "bestaburem", "ab": "Bestaburem", "afi": "βɛʂt͡θɐβɯɾɛɱ", "es": "toser", "cat": "verbo", "def": "Tener tos o expulsar aire con tos.", "pas": "bestaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "bestus"},
+{"id": "heirgabum", "ab": "Heirgabum", "afi": "hɛʉɾɢɐβɯɱ", "es": "operación", "cat": "sust. m.", "def": "Intervención médica en la que se opera el cuerpo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heirgem"},
+{"id": "galdtaburouf", "ab": "Galdtaburouf", "afi": "ɢɐɭðt͡θɐβɯɾoɯɸ", "es": "resfriado", "cat": "sust. f.", "def": "Enfermedad leve de las vías respiratorias causada por el frío o un virus.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "galdots"},
+{"id": "haeltaburabum", "ab": "Haeltaburabum", "afi": "hɐɛɭt͡θɐβɯɾɐβɯɱ", "es": "cura", "cat": "sust. m.", "def": "Tratamiento con el que se sana una enfermedad o una herida.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "haeltaburem"}
 ]
