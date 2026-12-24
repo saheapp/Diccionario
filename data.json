@@ -1633,5 +1633,10 @@
 {"id": "thridum", "ab": "Thridum", "afi": "t͡θhɾʉðɯɱ", "es": "un tercio", "cat": "sust.", "def": "Fracción 1/3.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "pelden", "ab": "Pelden", "afi": "p͡ɸɛɭðɛɴ", "es": "ir", "cat": "verbo", "def": "Desplazarse de un lugar a otro alejándose del hablante. Futuro con raíz propia: faer- (faere, faerst…).", "pas": "peldenht", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "okren", "ab": "Okren", "afi": "ok͡xɾɛɴ", "es": "venir", "cat": "verbo", "def": "Desplazarse hacia el hablante. Futuro con raíz propia: kum- (kume, kumst…).", "pas": "okrenht", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "merten", "ab": "Merten", "afi": "ɱɛɾt͡θɛɴ", "es": "hacer", "cat": "verbo", "def": "Realizar o producir algo. Futuro con raíz propia: doar- (doare, doarst…).", "pas": "mertenht", "vol": "Nuevo", "sec": "Gramática"}
+{"id": "merten", "ab": "Merten", "afi": "ɱɛɾt͡θɛɴ", "es": "hacer", "cat": "verbo", "def": "Realizar o producir algo. Futuro con raíz propia: doar- (doare, doarst…).", "pas": "mertenht", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "frabegin", "ab": "Frabegin", "afi": "ɸɾɐβɛɡʉɴ", "es": "principio", "cat": "sust. m.", "def": "Momento o parte en que algo empieza.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
+{"id": "porlearem", "ab": "Porlearem", "afi": "p͡ɸoɾɭɛɐɾɛɱ", "es": "fracasar", "cat": "verbo", "def": "Terminar mal un intento por no alcanzar lo que se buscaba.", "pas": "porlearemht", "vol": "Nuevo", "sec": "Social"},
+{"id": "porlearabum", "ab": "Porlearabum", "afi": "p͡ɸoɾɭɛɐɾɐβɯɱ", "es": "fracaso", "cat": "sust. m.", "def": "Resultado adverso de un intento.", "art": "ta", "vol": "Nuevo", "sec": "Social", "der": "porlearem"},
+{"id": "tapfielem", "ab": "Tapfielem", "afi": "t͡θɐp͡ɸɸʉɛɭɛɱ", "es": "palpar", "cat": "verbo", "def": "Tocar algo con las manos para reconocerlo.", "pas": "tapfielemht", "vol": "Nuevo", "sec": "Social"},
+{"id": "nemda", "ab": "Nemda", "afi": "ɴɛɱðɐ", "es": "tampoco", "cat": "adv.", "def": "Contracción de ne meda: «no… tampoco».", "vol": "Nuevo", "sec": "Gramática"}
 ]
