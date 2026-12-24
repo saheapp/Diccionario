@@ -2026,5 +2026,11 @@
 {"id": "galewabum", "ab": "Galewabum", "afi": "ɢɐɭɛwɐβɯɱ", "es": "traición", "cat": "sust. m.", "def": "Falta contra la lealtad que se debe a alguien.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "galewarem"},
 {"id": "gafridabum", "ab": "Gafridabum", "afi": "ɢɐɸɾʉðɐβɯɱ", "es": "reconciliación", "cat": "sust. m.", "def": "Hecho de volver a hacer las paces.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gafridem"},
 {"id": "pustakouf", "ab": "Pustakouf", "afi": "p͡ɸɯʂt͡θɐk͡xoɯɸ", "es": "pasado", "cat": "sust. f.", "def": "Tiempo que ya ha transcurrido.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "pustakaburem"},
-{"id": "sterdulep", "ab": "Sterdulep", "afi": "ʂt͡θɛɾðɯɭɛp͡ɸ", "es": "fuerza", "cat": "sust. m.", "def": "Capacidad de hacer algo con esfuerzo o de resistir.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sterdar"}
+{"id": "sterdulep", "ab": "Sterdulep", "afi": "ʂt͡θɛɾðɯɭɛp͡ɸ", "es": "fuerza", "cat": "sust. m.", "def": "Capacidad de hacer algo con esfuerzo o de resistir.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sterdar"},
+{"id": "gardoma", "ab": "Gardoma", "afi": "ɢɐɾðoɱɐ", "es": "economía", "cat": "sust. n.", "def": "Administración de los bienes y de la producción de una sociedad.", "art": "na", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "baudust", "ab": "Baudust", "afi": "βɐɯðɯʂt͡θ", "es": "industria", "cat": "sust. m.", "def": "Actividad que transforma materias primas en productos.", "art": "ta", "vol": "Nuevo", "sec": "Técnica, juego y cultura"},
+{"id": "ustiduem", "ab": "Ustiduem", "afi": "ɯʂt͡θʉðɯɛɱ", "es": "educar", "cat": "verbo", "def": "Guiar a alguien en su formación y en su conocimiento.", "pas": "ustiduemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "ustiduabum", "ab": "Ustiduabum", "afi": "ɯʂt͡θʉðɯɐβɯɱ", "es": "educación", "cat": "sust. m.", "def": "Formación que se da y se recibe para desarrollar el conocimiento y las capacidades.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "ustiduem"},
+{"id": "abnahum", "ab": "Abnahum", "afi": "ɐβɴɐhɯɱ", "es": "unidad", "cat": "sust. m.", "def": "Cualidad de lo que es uno y no está dividido.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "aben"},
+{"id": "olmnefunahum", "ab": "Olmnefunahum", "afi": "oɭɱɴɛɸɯɴɐhɯɱ", "es": "estabilidad", "cat": "sust. m.", "def": "Cualidad de lo que permanece sin cambios.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "olmen"}
 ]
