@@ -1924,7 +1924,7 @@
 {"id": "staalt", "ab": "Staalt", "afi": "ʂt͡θɐːɭt͡θ", "es": "acero", "cat": "sust. m.", "def": "Aleación de hierro y carbono, dura y resistente.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "aluum", "ab": "Aluum", "afi": "ɐɭɯ̽ɱ", "es": "aluminio", "cat": "sust. m.", "def": "Metal ligero, blanco plateado, que no se oxida con facilidad.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "broon", "ab": "Broon", "afi": "βɾoɴ", "es": "bronce", "cat": "sust. m.", "def": "Aleación de cobre y estaño.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
-{"id": "sargor", "ab": "Sargor", "afi": "sɐɾɢoɾ", "es": "latón", "cat": "sust. m.", "def": "Aleación amarilla de cobre y zinc.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
+{"id": "sargiub", "ab": "Sargiub", "afi": "sɐɾɡʉɯβ", "es": "latón", "cat": "sust. f.", "def": "Aleación amarilla de cobre y zinc.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "briil", "ab": "Briil", "afi": "βɾʉɭ", "es": "diamante", "cat": "sust. f.", "def": "Piedra preciosa muy dura, transparente y brillante.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "smaar", "ab": "Smaar", "afi": "sɱɐːɾ", "es": "esmeralda", "cat": "sust. m.", "def": "Piedra preciosa de color verde intenso.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "jaad", "ab": "Jaad", "afi": "iɐːð", "es": "jade", "cat": "sust. f.", "def": "Piedra dura, de color verde, usada en joyas y esculturas.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
