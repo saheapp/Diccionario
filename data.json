@@ -1786,13 +1786,14 @@
 {"id": "naturaspulep", "ab": "Naturaspulep", "afi": "ɴɐt͡θɯɾɐsp͡ɸɯɭɛp͡ɸ", "es": "naturaleza", "cat": "sust. m.", "def": "Conjunto de todo lo que existe sin intervención humana.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "naturasp"},
 {"id": "sasten", "ab": "Sasten", "afi": "sɐʂt͡θɛɴ", "es": "arco", "cat": "sust. m.", "def": "Línea o figura curva.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
 {"id": "silte", "ab": "Silte", "afi": "sʉɭt͡θɛ", "es": "iris", "cat": "sust. n.", "def": "Membrana coloreada del ojo que rodea la pupila.", "art": "na", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
-{"id": "aljelos", "ab": "Aljelos", "afi": "ɐɭiɛɭos", "es": "celos", "cat": "sust. m.", "def": "Sentimiento de inquietud o envidia por la posible pérdida del afecto de alguien.", "art": "ta", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "undasna", "ab": "Undasna", "afi": "ɯɴðɐsɴɐ", "es": "asco", "cat": "sust. n.", "def": "Repugnancia que produce algo.", "art": "na", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "lijel", "ab": "Lijel", "afi": "ɭʉiɛɭ", "es": "celos", "cat": "sust. f.", "def": "Sentimiento de inquietud o envidia por la posible pérdida del afecto de alguien.", "art": "sa", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "dasna", "ab": "Dasna", "afi": "ðɐsɴɐ", "es": "asco", "cat": "sust. n.", "def": "Repugnancia que produce algo.", "art": "na", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
 {"id": "honmin", "ab": "Honmin", "afi": "hoɴɱʉɴ", "es": "nostalgia", "cat": "sust. m.", "def": "Pena por la ausencia de lo que se ha perdido o de un lugar querido.", "art": "ta", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "gengsam", "ab": "Gengsam", "afi": "ɡɛŋsɐɱ", "es": "tierno", "cat": "adj.", "def": "Blando, delicado y afectuoso.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "atsedes", "ab": "Atsedes", "afi": "ɐt͡θsɛðɛs", "es": "grato", "cat": "adj.", "def": "Agradable y bien recibido.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "leiharem", "ab": "Leiharem", "afi": "ɭɛʉhɐɾɛɱ", "es": "aliviar", "cat": "verbo", "def": "Disminuir un dolor o una carga.", "pas": "leiharemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "gengsamegul", "ab": "Gengsamegul", "afi": "ɡɛŋsɐɱɛɢɯɭ", "es": "ternura", "cat": "sust. f.", "def": "Cualidad de tierno; sentimiento de afecto delicado.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "gengsam"},
-{"id": "atsedesipoh", "ab": "Atsedesipoh", "afi": "ɐt͡θsɛðɛsʉp͡ɸoh", "es": "gratitud", "cat": "sust. f.", "def": "Sentimiento de quien agradece un favor o un beneficio.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "atsedes"},
-{"id": "leiharabum", "ab": "Leiharabum", "afi": "ɭɛʉhɐɾɐβɯɱ", "es": "alivio", "cat": "sust. m.", "def": "Disminución de un dolor o de una carga.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "leiharem"}
+{"id": "sagin", "ab": "Sagin", "afi": "sɐɡʉɴ", "es": "tierno", "cat": "adj.", "def": "Blando, delicado y afectuoso.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "atien", "ab": "Atien", "afi": "ɐt͡θʉɛɴ", "es": "grato", "cat": "adj.", "def": "Agradable y bien recibido.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "leihan", "ab": "Leihan", "afi": "ɭɛʉhɐɴ", "es": "aliviar", "cat": "verbo", "def": "Disminuir un dolor o una carga.", "pas": "leihanht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "sagnegul", "ab": "Sagnegul", "afi": "sɐɡɴɛɢɯɭ", "es": "ternura", "cat": "sust. f.", "def": "Cualidad de tierno; sentimiento de afecto delicado.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "sagin"},
+{"id": "atinipoh", "ab": "Atinipoh", "afi": "ɐt͡θʉɴʉp͡ɸoh", "es": "gratitud", "cat": "sust. f.", "def": "Sentimiento de quien agradece un favor o un beneficio.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "atien"},
+{"id": "leihnabum", "ab": "Leihnabum", "afi": "ɭɛʉhɴɐβɯɱ", "es": "alivio", "cat": "sust. m.", "def": "Disminución de un dolor o de una carga.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "leihan"},
+{"id": "sedes", "ab": "Sedes", "afi": "sɛðɛs", "es": "sede", "cat": "sust. m.", "def": "Lugar donde reside o tiene su domicilio una institución, un gobierno o una empresa.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"}
 ]
