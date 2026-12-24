@@ -1055,8 +1055,8 @@
 {"id": "usairnetaburem", "ab": "Usairnetaburem", "afi": "ɯsɐʉɾɴɛt͡θɐβɯɾɛɱ", "es": "enviar", "cat": "verbo", "def": "Hacer llegar un mensaje u objeto a un lugar.", "pas": "usairnetaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usairnet"},
 {"id": "ranhsem", "ab": "Ranhsem", "afi": "ɾɐɴhsɛɱ", "es": "cálculo", "cat": "sust. m.", "def": "Operación con números para hallar un resultado.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "ranhsemaburem", "ab": "Ranhsemaburem", "afi": "ɾɐɴhsɛɱɐβɯɾɛɱ", "es": "calcular", "cat": "verbo", "def": "Hallar un resultado con números.", "pas": "ranhsemaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "ranhsem"},
-{"id": "frifeg", "ab": "Frifeg", "afi": "ɸɾʉɸɛɡ", "es": "congelación", "cat": "sust. f.", "def": "Paso de un líquido a hielo por efecto del frío.", "art": "sa", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "frifegaburem", "ab": "Frifegaburem", "afi": "ɸɾʉɸɛɢɐβɯɾɛɱ", "es": "congelar", "cat": "verbo", "def": "Convertir un líquido en hielo por el frío.", "pas": "frifegaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "frifeg"},
-{"id": "samolt", "ab": "Samolt", "afi": "sɐɱoɭt͡θ", "es": "conjunto", "cat": "sust. m.", "def": "Reunión de varias cosas que se consideran juntas.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "samoltaburem", "ab": "Samoltaburem", "afi": "sɐɱoɭt͡θɐβɯɾɛɱ", "es": "juntar", "cat": "verbo", "def": "Poner varias cosas en un mismo conjunto.", "pas": "samoltaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "samolt"}
+{"id": "frogeg", "ab": "Frogeg", "afi": "ɸɾoɡɛɡ", "es": "congelación", "cat": "sust. f.", "def": "Paso de un líquido a hielo por efecto del frío.", "art": "sa", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "frogegaburem", "ab": "Frogegaburem", "afi": "ɸɾoɡɛɢɐβɯɾɛɱ", "es": "congelar", "cat": "verbo", "def": "Convertir un líquido en hielo por el frío.", "pas": "frogegaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "frogeg"},
+{"id": "samolet", "ab": "Samolet", "afi": "sɐɱoɭɛt͡θ", "es": "conjunto", "cat": "sust. m.", "def": "Reunión de varias cosas que se consideran juntas.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "samoletaburem", "ab": "Samoletaburem", "afi": "sɐɱoɭɛt͡θɐβɯɾɛɱ", "es": "juntar", "cat": "verbo", "def": "Poner varias cosas en un mismo conjunto.", "pas": "samoletaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "samolet"}
 ]
