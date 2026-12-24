@@ -1043,5 +1043,14 @@
 {"id": "helsikodw", "ab": "Helsikodw", "afi": "hɛɭsʉk͡xoðw", "es": "peluquero", "cat": "sust.", "def": "Persona que corta y arregla el pelo.", "vol": "Nuevo", "sec": "Derivadas", "der": "helsik"},
 {"id": "gralnes", "ab": "Gralnes", "afi": "ɡɾɐɭɴɛs", "es": "reina", "cat": "sust.", "def": "Mujer que gobierna un reino o esposa del rey.", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "anfroe", "ab": "Anfroe", "afi": "ɐɴɸɾoɛ", "es": "señora", "cat": "sust.", "def": "Mujer de rango o a quien se trata con respeto.", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "sebustun", "ab": "Sebustun", "afi": "sɛβɯʂt͡θɯɴ", "es": "sastre", "cat": "sust.", "def": "Persona que hace y arregla prendas de vestir.", "vol": "Nuevo", "sec": "Vocabulario V"}
+{"id": "sebustun", "ab": "Sebustun", "afi": "sɛβɯʂt͡θɯɴ", "es": "sastre", "cat": "sust.", "def": "Persona que hace y arregla prendas de vestir.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "margofikaburem", "ab": "Margofikaburem", "afi": "ɱɐɾɢoɸʉk͡xɐβɯɾɛɱ", "es": "pintar", "cat": "verbo", "def": "Cubrir una superficie con colores.", "pas": "margofikaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "margofik"},
+{"id": "fonjoeraburem", "ab": "Fonjoeraburem", "afi": "ɸoɴioɛɾɐβɯɾɛɱ", "es": "quemar", "cat": "verbo", "def": "Destruir o dañar algo con fuego.", "pas": "fonjoeraburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "fonjoer"},
+{"id": "wasrugenaburem", "ab": "Wasrugenaburem", "afi": "wɐsɾɯɡɛɴɐβɯɾɛɱ", "es": "vestirse", "cat": "verbo", "def": "Ponerse ropa.", "pas": "wasrugenaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "wasrugen"},
+{"id": "paidoialaburem", "ab": "Paidoialaburem", "afi": "p͡ɸɐʉðoʉɐɭɐβɯɾɛɱ", "es": "tejer", "cat": "verbo", "def": "Hacer tela entrelazando hilos.", "pas": "paidoialaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "paidoial"},
+{"id": "torsunaburem", "ab": "Torsunaburem", "afi": "t͡θoɾsɯɴɐβɯɾɛɱ", "es": "morder", "cat": "verbo", "def": "Apretar algo con los dientes.", "pas": "torsunaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "torsun"},
+{"id": "sutorejurem", "ab": "Sutorejurem", "afi": "sɯt͡θoɾɛiɯɾɛɱ", "es": "olfatear", "cat": "verbo", "def": "Oler con insistencia.", "pas": "sutorejuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "sutor"},
+{"id": "gelababurem", "ab": "Gelababurem", "afi": "ɡɛɭɐβɐβɯɾɛɱ", "es": "apuñalar", "cat": "verbo", "def": "Herir con un cuchillo.", "pas": "gelababuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "gelab"},
+{"id": "deadausifurem", "ab": "Deadausifurem", "afi": "ðɛɐðɐɯsʉɸɯɾɛɱ", "es": "matar", "cat": "verbo", "def": "Quitar la vida.", "pas": "deadausifuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "deadaus"},
+{"id": "usairnetaburem", "ab": "Usairnetaburem", "afi": "ɯsɐʉɾɴɛt͡θɐβɯɾɛɱ", "es": "enviar", "cat": "verbo", "def": "Hacer llegar un mensaje u objeto a un lugar.", "pas": "usairnetaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usairnet"}
 ]
