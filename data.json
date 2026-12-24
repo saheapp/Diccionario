@@ -1870,13 +1870,14 @@
 {"id": "tuft", "ab": "Tuft", "afi": "t͡θɯɸt͡θ", "es": "postre", "cat": "sust. m.", "def": "Alimento dulce que se toma al final de la comida.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "egfohem", "ab": "Egfohem", "afi": "ɛɡɸohɛɱ", "es": "guisar", "cat": "verbo", "def": "Cocinar un alimento a fuego lento, con salsa.", "pas": "egfohemht", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "egfohabum", "ab": "Egfohabum", "afi": "ɛɡɸohɐβɯɱ", "es": "guiso", "cat": "sust. m.", "def": "Comida preparada guisando.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "egfohem"},
-{"id": "tahuljem", "ab": "Tahuljem", "afi": "t͡θɐhɯɭiɛɱ", "es": "cubrir", "cat": "verbo", "def": "Poner algo sobre otra cosa para taparla.", "pas": "tahuljemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "tahuljouf", "ab": "Tahuljouf", "afi": "t͡θɐhɯɭioɯɸ", "es": "cubierto", "cat": "sust. f.", "def": "Conjunto de cuchara, tenedor y cuchillo para comer; también, tapado.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "tahuljem"},
 {"id": "dinlin", "ab": "Dinlin", "afi": "ðʉɴɭʉɴ", "es": "servilleta", "cat": "sust. m.", "def": "Paño pequeño que se usa en la mesa para limpiarse.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "dien"},
-{"id": "stilshe", "ab": "Stilshe", "afi": "ʂt͡θʉɭʃɛ", "es": "taza", "cat": "sust. n.", "def": "Recipiente pequeño con asa, para tomar bebidas calientes.", "art": "na", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "tesdaug", "ab": "Tesdaug", "afi": "t͡θɛsðɐɯɡ", "es": "pasta", "cat": "sust. f.", "def": "Masa comestible de harina, que se cuece para comerla.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "tirhon", "ab": "Tirhon", "afi": "t͡θʉɾhoɴ", "es": "pollo", "cat": "sust. m.", "def": "Ave de corral joven, de la que se aprovecha la carne.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "alplus", "ab": "Alplus", "afi": "ɐɭp͡ɸɭɯs", "es": "manzana", "cat": "sust. m.", "def": "Fruto redondo, de piel lisa y pulpa blanca y dulce.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "madorte", "ab": "Madorte", "afi": "ɱɐðoɾt͡θɛ", "es": "pera", "cat": "sust. n.", "def": "Fruto alargado, de pulpa blanda y dulce.", "art": "na", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
-{"id": "banfig", "ab": "Banfig", "afi": "βɐɴɸʉɡ", "es": "plátano", "cat": "sust. f.", "def": "Fruto alargado y curvo, de cáscara amarilla y pulpa blanda.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"}
+{"id": "banfig", "ab": "Banfig", "afi": "βɐɴɸʉɡ", "es": "plátano", "cat": "sust. f.", "def": "Fruto alargado y curvo, de cáscara amarilla y pulpa blanda.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
+{"id": "tilshe", "ab": "Tilshe", "afi": "t͡θʉɭʃɛ", "es": "taza", "cat": "sust. n.", "def": "Recipiente pequeño con asa, para tomar bebidas calientes.", "art": "na", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
+{"id": "tahul", "ab": "Tahul", "afi": "t͡θɐhɯɭ", "es": "cubierto", "cat": "sust. f.", "def": "Conjunto de cuchara, tenedor y cuchillo para comer; también, tapado.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
+{"id": "tahulem", "ab": "Tahulem", "afi": "t͡θɐhɯɭɛɱ", "es": "cubrir", "cat": "verbo", "def": "Poner algo sobre otra cosa para taparla.", "pas": "tahulemht", "vol": "Nuevo", "sec": "Derivadas", "der": "tahul"},
+{"id": "orat", "ab": "Orat", "afi": "oɾɐt͡θ", "es": "rezar", "cat": "verbo", "def": "Dirigir oraciones a una divinidad.", "pas": "oratht", "vol": "Nuevo", "sec": "Sociedad y cultura"}
 ]
