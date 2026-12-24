@@ -2196,5 +2196,11 @@
 {"id": "walbejun", "ab": "Walbejun", "afi": "wɐɭβɛiɯɴ", "es": "emboscada", "cat": "sust. m.", "def": "Ataque por sorpresa desde un lugar oculto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "walbo"},
 {"id": "berkradeb", "ab": "Berkradeb", "afi": "βɛɾk͡xɾɐðɛβ", "es": "proteccionismo", "cat": "sust. f.", "def": "Política que protege la producción propia.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "berkerem"},
 {"id": "rifewar", "ab": "Rifewar", "afi": "ɾʉɸɛwɐɾ", "es": "realidad", "cat": "sust. m.", "def": "Cualidad de lo que es real.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "rief"},
-{"id": "heemagstemm", "ab": "Heemagstemm", "afi": "hɛɱɐɡʂt͡θɛɱ", "es": "altavoz", "cat": "sust. m.", "def": "Aparato que amplifica el sonido.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heemag"}
+{"id": "heemagstemm", "ab": "Heemagstemm", "afi": "hɛɱɐɡʂt͡θɛɱ", "es": "altavoz", "cat": "sust. m.", "def": "Aparato que amplifica el sonido.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heemag"},
+{"id": "entbairmanem", "ab": "Entbairmanem", "afi": "ɛɴt͡θβɐʉɾɱɐɴɛɱ", "es": "descargar", "cat": "verbo", "def": "Quitar la carga de algo.", "pas": "entbairmanemht", "vol": "Nuevo", "sec": "Derivadas", "der": "bairmanem"},
+{"id": "aurstauitel", "ab": "Aurstauitel", "afi": "ɐɯɾʂt͡θɐɯʉt͡θɛɭ", "es": "prejuicio", "cat": "sust. f.", "def": "Juicio formado antes de conocer bien algo.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "stauitel"},
+{"id": "entsentoburem", "ab": "Entsentoburem", "afi": "ɛɴt͡θsɛɴt͡θoβɯɾɛɱ", "es": "descentralizar", "cat": "verbo", "def": "Repartir el poder fuera del centro.", "pas": "entsentoburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "sentoburem"},
+{"id": "samelbislibaburem", "ab": "Samelbislibaburem", "afi": "sɐɱɛɭβʉsɭʉβɐβɯɾɛɱ", "es": "convivir", "cat": "verbo", "def": "Vivir en compañía de otros.", "pas": "samelbislibaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "elbislibaburem"},
+{"id": "entsentbrabum", "ab": "Entsentbrabum", "afi": "ɛɴt͡θsɛɴt͡θβɾɐβɯɱ", "es": "descentralización", "cat": "sust. m.", "def": "Acción de descentralizar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "entsentoburem"},
+{"id": "samelbislibbrumab", "ab": "Samelbislibbrumab", "afi": "sɐɱɛɭβʉsɭʉβɾɯɱɐβ", "es": "convivencia", "cat": "sust. f.", "def": "Hecho de convivir.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "samelbislibaburem"}
 ]
