@@ -1040,5 +1040,8 @@
 {"id": "phreaburem", "ab": "Phreaburem", "afi": "p͡ɸhɾɛɐβɯɾɛɱ", "es": "escribir", "cat": "verbo", "def": "Trazar letras o signos para expresar algo.", "pas": "phreaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "phrei"},
 {"id": "phreujar", "ab": "Phreujar", "afi": "p͡ɸhɾɛɯiɐɾ", "es": "escritor", "cat": "sust.", "def": "Persona que escribe obras.", "vol": "Nuevo", "sec": "Derivadas", "der": "phrei"},
 {"id": "leurikujar", "ab": "Leurikujar", "afi": "ɭɛɯɾʉk͡xɯiɐɾ", "es": "mentiroso", "cat": "sust.", "def": "Persona que miente.", "vol": "Nuevo", "sec": "Derivadas", "der": "leurik"},
-{"id": "helsikodw", "ab": "Helsikodw", "afi": "hɛɭsʉk͡xoðw", "es": "peluquero", "cat": "sust.", "def": "Persona que corta y arregla el pelo.", "vol": "Nuevo", "sec": "Derivadas", "der": "helsik"}
+{"id": "helsikodw", "ab": "Helsikodw", "afi": "hɛɭsʉk͡xoðw", "es": "peluquero", "cat": "sust.", "def": "Persona que corta y arregla el pelo.", "vol": "Nuevo", "sec": "Derivadas", "der": "helsik"},
+{"id": "gralnes", "ab": "Gralnes", "afi": "ɡɾɐɭɴɛs", "es": "reina", "cat": "sust.", "def": "Mujer que gobierna un reino o esposa del rey.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "anfroe", "ab": "Anfroe", "afi": "ɐɴɸɾoɛ", "es": "señora", "cat": "sust.", "def": "Mujer de rango o a quien se trata con respeto.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "sebustun", "ab": "Sebustun", "afi": "sɛβɯʂt͡θɯɴ", "es": "sastre", "cat": "sust.", "def": "Persona que hace y arregla prendas de vestir.", "vol": "Nuevo", "sec": "Vocabulario V"}
 ]
