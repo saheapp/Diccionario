@@ -1558,7 +1558,7 @@
 {"id": "mut", "ab": "Mut", "afi": "ɱɯt͡θ", "es": "debería (consejo)", "cat": "partícula", "def": "Condicional de consejo.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "solt", "ab": "Solt", "afi": "soɭt͡θ", "es": "debería (norma)", "cat": "partícula", "def": "Condicional de norma u obligación.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "dor", "ab": "Dor", "afi": "ðoɾ", "es": "podría (permiso)", "cat": "partícula", "def": "Condicional de permiso o autorización.", "vol": "Nuevo", "sec": "Gramática"},
-{"id": "mog", "ab": "Mog", "afi": "ɱoɡ", "es": "tal vez", "cat": "partícula", "def": "Condicional de posibilidad.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "mog", "ab": "Mog", "afi": "ɱoɡ", "es": "tal vez; quizás", "cat": "partícula", "def": "Condicional de posibilidad.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "vurd", "ab": "Vurd", "afi": "vɯɾð", "es": "sería, haría", "cat": "partícula", "def": "Condicional general.", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "mer", "ab": "Mer", "afi": "ɱɐː", "es": "más", "cat": "comparación", "def": "Forma el comparativo de superioridad (mer + adjetivo + dan) y el superlativo (mer + adjetivo + fon).", "vol": "Nuevo", "sec": "Gramática"},
 {"id": "dan", "ab": "Dan", "afi": "ðɐɴ", "es": "que", "cat": "comparación", "def": "Segundo término del comparativo de superioridad y de inferioridad.", "vol": "Nuevo", "sec": "Gramática"},
@@ -2068,11 +2068,12 @@
 {"id": "trefant", "ab": "Trefant", "afi": "t͡θɾɛɸɐɴt͡θ", "es": "broma", "cat": "sust. m.", "def": "Cosa que se dice o se hace para reír o burlarse de alguien.", "art": "ta", "vol": "Nuevo", "sec": "Social"},
 {"id": "otlei", "ab": "Otlei", "afi": "ot͡θɭɛʉ", "es": "idea", "cat": "sust. n.", "def": "Pensamiento que se forma en la mente; ocurrencia.", "art": "na", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
 {"id": "gonarat", "ab": "Gonarat", "afi": "ɢoɴɐɾɐt͡θ", "es": "problema", "cat": "sust. m.", "def": "Asunto difícil que hay que resolver.", "art": "ta", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
-{"id": "talagi", "ab": "Talagi", "afi": "t͡θɐɭɐɡʉ", "es": "quizás", "cat": "adv.", "def": "Tal vez; expresa duda o posibilidad.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
 {"id": "waiene", "ab": "Waiene", "afi": "wɐʉɛɴɛ", "es": "vaya", "cat": "interj.", "def": "Expresa sorpresa, disgusto o admiración.", "vol": "Nuevo", "sec": "Social"},
 {"id": "swahor", "ab": "Swahor", "afi": "swɐhoɾ", "es": "así", "cat": "adv.", "def": "De este modo.", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
 {"id": "atinawes", "ab": "Atinawes", "afi": "ɐt͡θʉɴɐwɛs", "es": "gracias", "cat": "sust. m.", "def": "Expresión de agradecimiento; gracia.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "atien"},
 {"id": "sibhrtaburem", "ab": "Sibhrtaburem", "afi": "sʉβhɾt͡θɐβɯɾɛɱ", "es": "acordar", "cat": "verbo", "def": "Ponerse de acuerdo; decidir algo en común.", "pas": "sibhrtaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "sibhert"},
 {"id": "sibhrtabum", "ab": "Sibhrtabum", "afi": "sʉβhɾt͡θɐβɯɱ", "es": "acuerdo", "cat": "sust. m.", "def": "Decisión tomada en común por dos o más personas.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sibhert"},
-{"id": "airsouf", "ab": "Airsouf", "afi": "ɐʉɾsoɯɸ", "es": "equivocado", "cat": "adj.", "def": "Que se ha equivocado; erróneo.", "vol": "Nuevo", "sec": "Derivadas", "der": "airsem"}
+{"id": "airsouf", "ab": "Airsouf", "afi": "ɐʉɾsoɯɸ", "es": "equivocado", "cat": "adj.", "def": "Que se ha equivocado; erróneo.", "vol": "Nuevo", "sec": "Derivadas", "der": "airsem"},
+{"id": "da", "ab": "Da", "afi": "ðɐ", "es": "sí", "cat": "partícula", "def": "Respuesta afirmativa.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "oke", "ab": "Oke", "afi": "ok͡xɛ", "es": "vale", "cat": "partícula", "def": "Expresa acuerdo o aceptación.", "vol": "Nuevo", "sec": "Gramática"}
 ]
