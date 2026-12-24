@@ -1647,7 +1647,7 @@
 {"id": "hlabarigol", "ab": "Hlabarigol", "afi": "hɭɐβɐɾʉɢoɭ", "es": "risible", "cat": "adj.", "def": "Risible.", "vol": "Nuevo", "sec": "Derivadas", "der": "hlabarem"},
 {"id": "grenarabum", "ab": "Grenarabum", "afi": "ɡɾɛɴɐɾɐβɯɱ", "es": "llanto", "cat": "sust. m.", "def": "Llanto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "grenarem"},
 {"id": "grenaremil", "ab": "Grenaremil", "afi": "ɡɾɛɴɐɾɛɱʉɭ", "es": "llorón", "cat": "sust.", "def": "Llorón.", "vol": "Nuevo", "sec": "Derivadas", "der": "grenarem"},
-{"id": "idjanujar", "ab": "Idjanujar", "afi": "ʉðiɐɴɯiɐɾ", "es": "comedor", "cat": "sust.", "def": "Comedor.", "vol": "Nuevo", "sec": "Derivadas", "der": "idjanem"},
+{"id": "idjanujar", "ab": "Idjanujar", "afi": "ʉðiɐɴɯiɐɾ", "es": "comensal", "cat": "sust.", "def": "Persona que come.", "vol": "Nuevo", "sec": "Derivadas", "der": "idjanem"},
 {"id": "idjanigol", "ab": "Idjanigol", "afi": "ʉðiɐɴʉɢoɭ", "es": "comible", "cat": "adj.", "def": "Comible.", "vol": "Nuevo", "sec": "Derivadas", "der": "idjanem"},
 {"id": "idjanouf", "ab": "Idjanouf", "afi": "ʉðiɐɴoɯɸ", "es": "comido", "cat": "adj.", "def": "Comido.", "vol": "Nuevo", "sec": "Derivadas", "der": "idjanem"},
 {"id": "trinkujar", "ab": "Trinkujar", "afi": "t͡θɾʉɴk͡xɯiɐɾ", "es": "bebedor", "cat": "sust.", "def": "Bebedor.", "vol": "Nuevo", "sec": "Derivadas", "der": "trinkem"},
@@ -1704,5 +1704,15 @@
 {"id": "utsagalodw", "ab": "Utsagalodw", "afi": "ɯt͡θsɐɢɐɭoðw", "es": "callejero", "cat": "adj.", "def": "Callejero.", "vol": "Nuevo", "sec": "Derivadas", "der": "utsagal"},
 {"id": "sneewer", "ab": "Sneewer", "afi": "sɴɛwɐː", "es": "nieve", "cat": "sust. m.", "def": "Agua helada que cae del cielo en copos blancos.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima", "sin": ["snaelur"]},
 {"id": "sonn", "ab": "Sonn", "afi": "soɴ", "es": "sol", "cat": "sust. m.", "def": "Astro que da luz y calor a la Tierra.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["napsunin"]},
-{"id": "monn", "ab": "Monn", "afi": "ɱoɴ", "es": "luna", "cat": "sust. m.", "def": "Astro que gira alrededor de la Tierra y brilla de noche.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["ilmoane"]}
+{"id": "monn", "ab": "Monn", "afi": "ɱoɴ", "es": "luna", "cat": "sust. m.", "def": "Astro que gira alrededor de la Tierra y brilla de noche.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza", "sin": ["ilmoane"]},
+{"id": "trobail", "ab": "Trobail", "afi": "t͡θɾoβɐʉɭ", "es": "escalera", "cat": "sust. f.", "def": "Conjunto de escalones que une dos niveles.", "art": "sa", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "sobgelan", "ab": "Sobgelan", "afi": "soβɡɛɭɐɴ", "es": "habitación", "cat": "sust. m.", "def": "Cada una de las estancias cerradas de una vivienda.", "art": "ta", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "suhalde", "ab": "Suhalde", "afi": "sɯhɐɭðɛ", "es": "cocina", "cat": "sust. n.", "def": "Estancia de la casa donde se preparan los alimentos.", "art": "na", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "firbainu", "ab": "Firbainu", "afi": "ɸʉɾβɐʉɴɯ", "es": "baño", "cat": "sust. n.", "def": "Estancia de la casa destinada al aseo.", "art": "na", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "hutgail", "ab": "Hutgail", "afi": "hɯt͡θɢɐʉɭ", "es": "nevera", "cat": "sust. f.", "def": "Electrodoméstico que conserva fríos los alimentos.", "art": "sa", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "sutlabe", "ab": "Sutlabe", "afi": "sɯt͡θɭɐβɛ", "es": "horno", "cat": "sust. n.", "def": "Aparato cerrado en el que se calienta o se cuece un alimento.", "art": "na", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "mosgarbi", "ab": "Mosgarbi", "afi": "ɱosɢɐɾβʉ", "es": "lavadora", "cat": "sust. n.", "def": "Máquina que lava la ropa.", "art": "na", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "sardfor", "ab": "Sardfor", "afi": "sɐɾðɸoɾ", "es": "tenedor", "cat": "sust. m.", "def": "Cubierto de mesa con púas, con el que se pinchan los alimentos.", "art": "ta", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "lepilar", "ab": "Lepilar", "afi": "ɭɛp͡ɸʉɭɐɾ", "es": "cuchara", "cat": "sust. m.", "def": "Cubierto de mesa con un extremo cóncavo, con el que se toman alimentos líquidos o blandos.", "art": "ta", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
+{"id": "tuck", "ab": "Tuck", "afi": "t͡θɯk͡xk͡x", "es": "comida", "cat": "sust. f.", "def": "Alimento que se toma para nutrirse.", "art": "sa", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"}
 ]
