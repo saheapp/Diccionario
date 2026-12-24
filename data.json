@@ -490,5 +490,6 @@
 {"id": "alestatasp", "ab": "Alestatasp", "afi": "ɐɭɛʂt͡θɐt͡θɐsp͡ɸ", "es": "estatal", "cat": "adj.", "def": "Del Estado.", "vol": "Nuevo", "sec": "Derivadas", "der": "alestat"},
 {"id": "polistasp", "ab": "Polistasp", "afi": "p͡ɸoɭʉʂt͡θɐsp͡ɸ", "es": "policial", "cat": "adj.", "def": "De la policía.", "vol": "Nuevo", "sec": "Derivadas", "der": "polist"},
 {"id": "stopailasp", "ab": "Stopailasp", "afi": "ʂt͡θop͡ɸɐʉɭɐsp͡ɸ", "es": "judicial", "cat": "adj.", "def": "De los jueces o de la justicia.", "vol": "Nuevo", "sec": "Derivadas", "der": "stopail"},
-{"id": "natsionaspahum", "ab": "Natsionaspahum", "afi": "ɴɐt͡θsʉoɴɐsp͡ɸɐhɯɱ", "es": "nacionalidad", "cat": "sust. m.", "def": "Condición de pertenecer a una nación.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "natsionasp"}
+{"id": "natsionaspahum", "ab": "Natsionaspahum", "afi": "ɴɐt͡θsʉoɴɐsp͡ɸɐhɯɱ", "es": "nacionalidad", "cat": "sust. m.", "def": "Condición de pertenecer a una nación.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "natsionasp"},
+{"id": "helsunenefun", "ab": "Helsunenefun", "afi": "hɛɭsɯɴɛɴɛɸɯɴ", "es": "saludable", "cat": "adj.", "def": "Que tiene buena salud o que la favorece.", "vol": "Nuevo", "sec": "Derivadas", "der": "helsunen"}
 ]
