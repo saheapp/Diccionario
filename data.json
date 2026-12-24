@@ -1068,7 +1068,6 @@
 {"id": "gulgearem", "ab": "Gulgearem", "afi": "ɢɯɭɡɛɐɾɛɱ", "es": "reunir", "cat": "verbo", "def": "Juntar a varias personas o cosas en un lugar.", "pas": "gulgearemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "airsem", "ab": "Airsem", "afi": "ɐʉɾsɛɱ", "es": "equivocarse", "cat": "verbo", "def": "Cometer un error por tomar una cosa por otra.", "pas": "airsemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "anhorg", "ab": "Anhorg", "afi": "ɐɴhoɾɡ", "es": "gancho", "cat": "sust. f.", "def": "Pieza curva que sirve para sujetar o colgar cosas.", "art": "sa", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "anhorgaburem", "ab": "Anhorgaburem", "afi": "ɐɴhoɾɢɐβɯɾɛɱ", "es": "colgar", "cat": "verbo", "def": "Sujetar algo de un punto alto sin que toque el suelo.", "pas": "anhorgaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "anhorg"},
 {"id": "hapstem", "ab": "Hapstem", "afi": "hɐp͡ɸʂt͡θɛɱ", "es": "levantarse", "cat": "verbo", "def": "Ponerse de pie o subir.", "pas": "hapstemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "jundat", "ab": "Jundat", "afi": "iɯɴðɐt͡θ", "es": "oferta", "cat": "sust. m.", "def": "Propuesta de dar algo a cambio de algo.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "jundataburem", "ab": "Jundataburem", "afi": "iɯɴðɐt͡θɐβɯɾɛɱ", "es": "ofrecer", "cat": "verbo", "def": "Presentar algo para que otro lo acepte.", "pas": "jundataburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "jundat"},
@@ -1082,7 +1081,6 @@
 {"id": "dailbanem", "ab": "Dailbanem", "afi": "ðɐʉɭβɐɴɛɱ", "es": "separar", "cat": "verbo", "def": "Apartar cosas que estaban juntas.", "pas": "dailbanemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "rubitem", "ab": "Rubitem", "afi": "ɾɯβʉt͡θɛɱ", "es": "fregar", "cat": "verbo", "def": "Limpiar algo frotándolo con agua.", "pas": "rubitemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "liget", "ab": "Liget", "afi": "ɭʉɡɛt͡θ", "es": "reposo", "cat": "sust. m.", "def": "Estado de quien descansa tumbado.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "ligetaburem", "ab": "Ligetaburem", "afi": "ɭʉɡɛt͡θɐβɯɾɛɱ", "es": "tumbarse", "cat": "verbo", "def": "Ponerse tendido para descansar.", "pas": "ligetaburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "liget"},
 {"id": "olbamelem", "ab": "Olbamelem", "afi": "oɭβɐɱɛɭɛɱ", "es": "derretir", "cat": "verbo", "def": "Hacer que un sólido pase a líquido por el calor.", "pas": "olbamelemht", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "rief", "ab": "Rief", "afi": "ɾʉɛɸ", "es": "real", "cat": "adj.", "def": "Que existe de verdad.", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "riefoburem", "ab": "Riefoburem", "afi": "ɾʉɛɸoβɯɾɛɱ", "es": "realizar", "cat": "verbo", "def": "Hacer real algo que se había pensado o planeado.", "pas": "riefoburemht", "vol": "Nuevo", "sec": "Vocabulario V", "der": "rief"},
@@ -1308,5 +1306,7 @@
 {"id": "ormgiraburem", "ab": "Ormgiraburem", "afi": "oɾɱɡʉɾɐβɯɾɛɱ", "es": "abrazar", "cat": "verbo", "def": "Rodear a alguien con los brazos.", "pas": "ormgiraburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "ormgir"},
 {"id": "ormgirabum", "ab": "Ormgirabum", "afi": "oɾɱɡʉɾɐβɯɱ", "es": "abrazo", "cat": "sust. m.", "def": "Gesto de rodear a alguien con los brazos en señal de afecto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "ormgiraburem"},
 {"id": "foldairtaburem", "ab": "Foldairtaburem", "afi": "ɸoɭðɐʉɾt͡θɐβɯɾɛɱ", "es": "enterrar", "cat": "verbo", "def": "Poner a un muerto bajo tierra.", "pas": "foldairtaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "foldairt"},
-{"id": "foldairtabum", "ab": "Foldairtabum", "afi": "ɸoɭðɐʉɾt͡θɐβɯɱ", "es": "entierro", "cat": "sust. m.", "def": "Acto de enterrar a un muerto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "foldairtaburem"}
+{"id": "foldairtabum", "ab": "Foldairtabum", "afi": "ɸoɭðɐʉɾt͡θɐβɯɱ", "es": "entierro", "cat": "sust. m.", "def": "Acto de enterrar a un muerto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "foldairtaburem"},
+{"id": "halgodem", "ab": "Halgodem", "afi": "hɐɭɢoðɛɱ", "es": "colgar", "cat": "verbo", "def": "Sujetar algo de un punto alto sin que toque el suelo.", "pas": "halgodemht", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "ensaligem", "ab": "Ensaligem", "afi": "ɛɴsɐɭʉɡɛɱ", "es": "tumbarse", "cat": "verbo", "def": "Ponerse tendido para descansar.", "pas": "ensaligemht", "vol": "Nuevo", "sec": "Vocabulario V"}
 ]
