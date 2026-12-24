@@ -1032,5 +1032,13 @@
 {"id": "dulenos", "ab": "Dulenos", "afi": "ðɯɭɛɴos", "es": "fiestón", "cat": "sust. m.", "def": "Fiesta grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "dulen"},
 {"id": "haisgipos", "ab": "Haisgipos", "afi": "hɐʉsɡʉp͡ɸos", "es": "barcazo", "cat": "sust. m.", "def": "Barco grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "haisgip"},
 {"id": "tafastalos", "ab": "Tafastalos", "afi": "t͡θɐɸɐʂt͡θɐɭos", "es": "mesón", "cat": "sust. m.", "def": "Mesa grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "tafastal"},
-{"id": "araitos", "ab": "Araitos", "afi": "ɐɾɐʉt͡θos", "es": "portón", "cat": "sust. m.", "def": "Puerta grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "arait"}
+{"id": "araitos", "ab": "Araitos", "afi": "ɐɾɐʉt͡θos", "es": "portón", "cat": "sust. m.", "def": "Puerta grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "arait"},
+{"id": "stilogra", "ab": "Stilogra", "afi": "ʂt͡θʉɭoɡɾɐ", "es": "robo", "cat": "sust. n.", "def": "Acción de quitar algo ajeno sin permiso.", "art": "na", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "phrei", "ab": "Phrei", "afi": "p͡ɸhɾɛʉ", "es": "escritura", "cat": "sust. n.", "def": "Acción de escribir, o texto escrito.", "art": "na", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "stilograburem", "ab": "Stilograburem", "afi": "ʂt͡θʉɭoɡɾɐβɯɾɛɱ", "es": "robar", "cat": "verbo", "def": "Quitar algo ajeno sin permiso.", "pas": "stilograburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "stilogra"},
+{"id": "stilr", "ab": "Stilr", "afi": "ʂt͡θʉɭɾ", "es": "ladrón", "cat": "sust.", "def": "Persona que roba.", "vol": "Nuevo", "sec": "Derivadas", "der": "stilogra"},
+{"id": "phreaburem", "ab": "Phreaburem", "afi": "p͡ɸhɾɛɐβɯɾɛɱ", "es": "escribir", "cat": "verbo", "def": "Trazar letras o signos para expresar algo.", "pas": "phreaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "phrei"},
+{"id": "phreujar", "ab": "Phreujar", "afi": "p͡ɸhɾɛɯiɐɾ", "es": "escritor", "cat": "sust.", "def": "Persona que escribe obras.", "vol": "Nuevo", "sec": "Derivadas", "der": "phrei"},
+{"id": "leurikujar", "ab": "Leurikujar", "afi": "ɭɛɯɾʉk͡xɯiɐɾ", "es": "mentiroso", "cat": "sust.", "def": "Persona que miente.", "vol": "Nuevo", "sec": "Derivadas", "der": "leurik"},
+{"id": "helsikodw", "ab": "Helsikodw", "afi": "hɛɭsʉk͡xoðw", "es": "peluquero", "cat": "sust.", "def": "Persona que corta y arregla el pelo.", "vol": "Nuevo", "sec": "Derivadas", "der": "helsik"}
 ]
