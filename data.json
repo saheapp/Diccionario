@@ -1354,5 +1354,6 @@
 {"id": "forsutanofir", "ab": "Forsutanofir", "afi": "ɸoɾsɯt͡θɐɴoɸʉɾ", "es": "ardiente", "cat": "adj.", "def": "Que arde o está muy caliente.", "vol": "Nuevo", "sec": "Vocabulario V", "der": "forsutanem"},
 {"id": "tif", "ab": "Tif", "afi": "t͡θʉɸ", "es": "mal", "cat": "adv.", "def": "De manera contraria a lo bueno o a lo debido.", "vol": "Nuevo", "sec": "Vocabulario V"},
 {"id": "korp", "ab": "Korp", "afi": "k͡xoɾp͡ɸ", "es": "físico (del cuerpo)", "cat": "adj.", "def": "Relativo al cuerpo de una persona o animal.", "vol": "Nuevo", "sec": "Vocabulario V"},
-{"id": "fisit", "ab": "Fisit", "afi": "ɸʉsʉt͡θ", "es": "físico (de la naturaleza)", "cat": "adj.", "def": "Relativo a la física y a las leyes de la naturaleza.", "vol": "Nuevo", "sec": "Vocabulario V"}
+{"id": "fisit", "ab": "Fisit", "afi": "ɸʉsʉt͡θ", "es": "físico (de la naturaleza)", "cat": "adj.", "def": "Relativo a la física y a las leyes de la naturaleza.", "vol": "Nuevo", "sec": "Vocabulario V"},
+{"id": "tifmen", "ab": "Tifmen", "afi": "t͡θʉɸɱɛɴ", "es": "malestar", "cat": "sust. m.", "def": "Sensación de encontrarse mal, sin llegar a estar enfermo.", "art": "ta", "vol": "Nuevo", "sec": "Vocabulario V", "der": "tif"}
 ]
