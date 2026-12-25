@@ -2390,5 +2390,8 @@
 {"id": "elrsabum", "ab": "Elrsabum", "afi": "ɛɭɾsɐβɯɱ", "es": "alcance", "cat": "sust. m.", "def": "Distancia a la que se llega.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "elersem"},
 {"id": "tawjnewol", "ab": "Tawjnewol", "afi": "t͡θɐwiɴɛwoɭ", "es": "activista", "cat": "sust. f.", "def": "Persona que actúa con energía por una causa.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "tawejen"},
 {"id": "sorghsubel", "ab": "Sorghsubel", "afi": "soɾχsɯβɛɭ", "es": "brujería", "cat": "sust. f.", "def": "Práctica de la magia de las brujas.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "sorgihes"},
-{"id": "falwdodw", "ab": "Falwdodw", "afi": "ɸɐɭwðoðw", "es": "barrera", "cat": "sust. m.", "def": "Obstáculo que cierra el paso.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "falwadi"}
+{"id": "falwdodw", "ab": "Falwdodw", "afi": "ɸɐɭwðoðw", "es": "barrera", "cat": "sust. m.", "def": "Obstáculo que cierra el paso.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "falwadi"},
+{"id": "jorbalen", "ab": "Jorbalen", "afi": "ioɾβɐɭɛɴ", "es": "disparar", "cat": "verbo", "def": "Lanzar un proyectil con un arma.", "pas": "jorbalenht", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "motabil", "ab": "Motabil", "afi": "ɱot͡θɐβʉɭ", "es": "recaudación", "cat": "sust. f.", "def": "Acción de reunir dinero, como los impuestos.", "art": "sa", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "synomes", "ab": "Synomes", "afi": "s (eɴ)waɪ(qab) ɴ o ɱ ɛ s", "es": "conspiración", "cat": "sust. m.", "def": "Acuerdo secreto contra una autoridad.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"}
 ]
