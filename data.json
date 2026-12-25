@@ -2491,5 +2491,17 @@
 {"id": "sulgaburem", "ab": "Sulgaburem", "afi": "sɯɭɢɐβɯɾɛɱ", "es": "punzar", "cat": "verbo", "def": "Producir un dolor agudo como el de una punta.", "pas": "sulgaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "suleg"},
 {"id": "ettraburem", "ab": "Ettraburem", "afi": "ɛt͡θɾɐβɯɾɛɱ", "es": "supurar", "cat": "verbo", "def": "Soltar pus una herida.", "pas": "ettraburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "ettor"},
 {"id": "kettaburem", "ab": "Kettaburem", "afi": "k͡xɛt͡θɐβɯɾɛɱ", "es": "cicatrizar", "cat": "verbo", "def": "Cerrarse una herida formando cicatriz.", "pas": "kettaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "kette"},
-{"id": "inbtulaburem", "ab": "Inbtulaburem", "afi": "ʉɴβt͡θɯɭɐβɯɾɛɱ", "es": "inflamar", "cat": "verbo", "def": "Hincharse una parte del cuerpo con calor e irritación.", "pas": "inbtulaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "tul"}
+{"id": "inbtulaburem", "ab": "Inbtulaburem", "afi": "ʉɴβt͡θɯɭɐβɯɾɛɱ", "es": "inflamar", "cat": "verbo", "def": "Hincharse una parte del cuerpo con calor e irritación.", "pas": "inbtulaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "tul"},
+{"id": "ticrabum", "ab": "Ticrabum", "afi": "t͡θʉk͡xɾɐβɯɱ", "es": "brillo", "cat": "sust. m.", "def": "Luz viva que despide algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "ticorem"},
+{"id": "ticrofir", "ab": "Ticrofir", "afi": "t͡θʉk͡xɾoɸʉɾ", "es": "brillante", "cat": "adj.", "def": "Que brilla.", "vol": "Nuevo", "sec": "Derivadas", "der": "ticorem"},
+{"id": "rotthnouf", "ab": "Rotthnouf", "afi": "ɾot͡θhɴoɯɸ", "es": "podrido", "cat": "adj.", "def": "Que se ha pudrido.", "vol": "Nuevo", "sec": "Derivadas", "der": "rotthenem"},
+{"id": "rotthnabum", "ab": "Rotthnabum", "afi": "ɾot͡θhɴɐβɯɱ", "es": "pudrición", "cat": "sust. m.", "def": "Hecho de pudrirse.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "rotthenem"},
+{"id": "sornabum", "ab": "Sornabum", "afi": "soɾɴɐβɯɱ", "es": "brote", "cat": "sust. m.", "def": "Tallo o yema que empieza a crecer.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "soranem"},
+{"id": "mistouf", "ab": "Mistouf", "afi": "ɱʉʂt͡θoɯɸ", "es": "cuajado", "cat": "adj.", "def": "Que se ha cuajado.", "vol": "Nuevo", "sec": "Derivadas", "der": "mistem"},
+{"id": "mistabum", "ab": "Mistabum", "afi": "ɱʉʂt͡θɐβɯɱ", "es": "cuajo", "cat": "sust. m.", "def": "Hecho de cuajar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "mistem"},
+{"id": "krakabum", "ab": "Krakabum", "afi": "k͡xɾɐk͡xɐβɯɱ", "es": "crujido", "cat": "sust. m.", "def": "Ruido seco al crujir.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "krakem"},
+{"id": "krakofir", "ab": "Krakofir", "afi": "k͡xɾɐk͡xoɸʉɾ", "es": "crujiente", "cat": "adj.", "def": "Que cruje.", "vol": "Nuevo", "sec": "Derivadas", "der": "krakem"},
+{"id": "ruztabum", "ab": "Ruztabum", "afi": "ɾɯtst͡θɐβɯɱ", "es": "zumbido", "cat": "sust. m.", "def": "Sonido continuo y grave de un zumbar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "ruztem"},
+{"id": "wanfabum", "ab": "Wanfabum", "afi": "wɐɴɸɐβɯɱ", "es": "mengua", "cat": "sust. m.", "def": "Disminución de algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "wanofem"},
+{"id": "wanfofir", "ab": "Wanfofir", "afi": "wɐɴɸoɸʉɾ", "es": "menguante", "cat": "adj.", "def": "Que mengua.", "vol": "Nuevo", "sec": "Derivadas", "der": "wanofem"}
 ]
