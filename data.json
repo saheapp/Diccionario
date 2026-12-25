@@ -2353,5 +2353,15 @@
 {"id": "fotwasrugen", "ab": "Fotwasrugen", "afi": "ɸot͡θwɐsɾɯɡɛɴ", "es": "calcetín", "cat": "sust. m.", "def": "Prenda que cubre el pie.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "labfot"},
 {"id": "nirbaum", "ab": "Nirbaum", "afi": "ɴʉɾβɐɯɱ", "es": "conquista", "cat": "sust. m.", "def": "Acción de ganar un lugar por la fuerza.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "nirabem"},
 {"id": "ustelobuem", "ab": "Ustelobuem", "afi": "ɯʂt͡θɛɭoβɯɛɱ", "es": "decomisar", "cat": "verbo", "def": "Quitar algo ilegal a alguien.", "pas": "ustelobuemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usteljem"},
-{"id": "trenmaum", "ab": "Trenmaum", "afi": "t͡θɾɛɴɱɐɯɱ", "es": "tensión", "cat": "sust. m.", "def": "Estado de lo que está apretado o forzado.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "trenomem"}
+{"id": "trenmaum", "ab": "Trenmaum", "afi": "t͡θɾɛɴɱɐɯɱ", "es": "tensión", "cat": "sust. m.", "def": "Estado de lo que está apretado o forzado.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "trenomem"},
+{"id": "foltifurem", "ab": "Foltifurem", "afi": "ɸoɭt͡θʉɸɯɾɛɱ", "es": "abastecer", "cat": "verbo", "def": "Llenar de lo necesario.", "pas": "foltifuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "folbetaburem"},
+{"id": "ranberem", "ab": "Ranberem", "afi": "ɾɐɴβɛɾɛɱ", "es": "borrar", "cat": "verbo", "def": "Quitar lo escrito o dibujado.", "pas": "ranberemht", "vol": "Nuevo", "sec": "Derivadas", "der": "rainbaburem"},
+{"id": "wanderem", "ab": "Wanderem", "afi": "wɐɴðɛɾɛɱ", "es": "retroceder", "cat": "verbo", "def": "Volver hacia atrás.", "pas": "wanderemht", "vol": "Nuevo", "sec": "Derivadas", "der": "wandem"},
+{"id": "fihrsfurem", "ab": "Fihrsfurem", "afi": "ɸʉhɾsɸɯɾɛɱ", "es": "perseguir", "cat": "verbo", "def": "Ir detrás de alguien para alcanzarlo.", "pas": "fihrsfuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "flihersem"},
+{"id": "begnabum", "ab": "Begnabum", "afi": "βɛɡɴɐβɯɱ", "es": "dominación", "cat": "sust. m.", "def": "Acción de dominar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gebaginem"},
+{"id": "newasgewar", "ab": "Newasgewar", "afi": "ɴɛwɐsɡɛwɐɾ", "es": "impunidad", "cat": "sust. m.", "def": "Falta de castigo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "wrasigor"},
+{"id": "godnewar", "ab": "Godnewar", "afi": "ɢoðɴɛwɐɾ", "es": "calidad", "cat": "sust. m.", "def": "Grado de bondad de algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "goedon"},
+{"id": "trinkejun", "ab": "Trinkejun", "afi": "t͡θɾʉɴk͡xɛiɯɴ", "es": "resaca", "cat": "sust. m.", "def": "Malestar tras beber mucho.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "trinkem"},
+{"id": "hitubel", "ab": "Hitubel", "afi": "hʉt͡θɯβɛɭ", "es": "rutina", "cat": "sust. f.", "def": "Conjunto de costumbres diarias.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "hibut"},
+{"id": "fenliokeralik", "ab": "Fenliokeralik", "afi": "ɸɛɴɭʉok͡xɛɾɐɭʉk͡x", "es": "relámpago", "cat": "sust. f.", "def": "Luz del rayo en el cielo.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "fenliog"}
 ]
