@@ -2393,5 +2393,22 @@
 {"id": "falwdodw", "ab": "Falwdodw", "afi": "ɸɐɭwðoðw", "es": "barrera", "cat": "sust. m.", "def": "Obstáculo que cierra el paso.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "falwadi"},
 {"id": "jorbalen", "ab": "Jorbalen", "afi": "ioɾβɐɭɛɴ", "es": "disparar", "cat": "verbo", "def": "Lanzar un proyectil con un arma.", "pas": "jorbalenht", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "motabil", "ab": "Motabil", "afi": "ɱot͡θɐβʉɭ", "es": "recaudación", "cat": "sust. f.", "def": "Acción de reunir dinero, como los impuestos.", "art": "sa", "vol": "Nuevo", "sec": "Estado, ley y administración"},
-{"id": "synomes", "ab": "Synomes", "afi": "s (eɴ)waɪ(qab) ɴ o ɱ ɛ s", "es": "conspiración", "cat": "sust. m.", "def": "Acuerdo secreto contra una autoridad.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"}
+{"id": "synomes", "ab": "Synomes", "afi": "s (eɴ)waɪ(qab) ɴ o ɱ ɛ s", "es": "conspiración", "cat": "sust. m.", "def": "Acuerdo secreto contra una autoridad.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "feletem", "ab": "Feletem", "afi": "ɸɛɭɛt͡θɛɱ", "es": "olvidar", "cat": "verbo", "def": "Dejar de tener algo en la memoria.", "pas": "feletemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "damitem", "ab": "Damitem", "afi": "ðɐɱʉt͡θɛɱ", "es": "terminar", "cat": "verbo", "def": "Poner fin a algo.", "pas": "damitemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "lipanem", "ab": "Lipanem", "afi": "ɭʉp͡ɸɐɴɛɱ", "es": "dormir", "cat": "verbo", "def": "Estar en reposo con los ojos cerrados y sin conciencia.", "pas": "lipanemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "daroem", "ab": "Daroem", "afi": "ðɐɾoɛɱ", "es": "cambiar", "cat": "verbo", "def": "Hacer que algo sea distinto.", "pas": "daroemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "rubalem", "ab": "Rubalem", "afi": "ɾɯβɐɭɛɱ", "es": "usar", "cat": "verbo", "def": "Emplear algo para un fin.", "pas": "rubalemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "jetem", "ab": "Jetem", "afi": "iɛt͡θɛɱ", "es": "poner", "cat": "verbo", "def": "Colocar algo en un lugar.", "pas": "jetemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "gingeem", "ab": "Gingeem", "afi": "ɡʉŋɛɱ", "es": "traer", "cat": "verbo", "def": "Llevar algo hacia donde está quien habla.", "pas": "gingeemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "hartem", "ab": "Hartem", "afi": "hɐɾt͡θɛɱ", "es": "escuchar", "cat": "verbo", "def": "Oír con atención.", "pas": "hartemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "hoppaem", "ab": "Hoppaem", "afi": "hop͡ɸɐɛɱ", "es": "esperar", "cat": "verbo", "def": "Quedarse hasta que llegue algo o alguien.", "pas": "hoppaemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "lata", "ab": "Lata", "afi": "ɭɐt͡θɐ", "es": "lento", "cat": "adj.", "def": "Que tarda más de lo normal.", "vol": "Nuevo", "sec": "Adjetivos"},
+{"id": "anfalir", "ab": "Anfalir", "afi": "ɐɴɸɐɭʉɾ", "es": "fácil", "cat": "adj.", "def": "Que se hace sin esfuerzo.", "vol": "Nuevo", "sec": "Adjetivos"},
+{"id": "wesnar", "ab": "Wesnar", "afi": "wɛsɴɐɾ", "es": "despierto", "cat": "adj.", "def": "Que no está dormido.", "vol": "Nuevo", "sec": "Adjetivos"},
+{"id": "wesnraburem", "ab": "Wesnraburem", "afi": "wɛsɴɾɐβɯɾɛɱ", "es": "despertar", "cat": "verbo", "def": "Dejar de dormir o hacer que alguien deje de dormir.", "pas": "wesnraburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "wesnar"},
+{"id": "frabgnaburem", "ab": "Frabgnaburem", "afi": "ɸɾɐβɡɴɐβɯɾɛɱ", "es": "empezar", "cat": "verbo", "def": "Dar principio a algo.", "pas": "frabgnaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "frabegin"},
+{"id": "entanfalir", "ab": "Entanfalir", "afi": "ɛɴt͡θɐɴɸɐɭʉɾ", "es": "difícil", "cat": "adj.", "def": "Que cuesta mucho esfuerzo.", "vol": "Nuevo", "sec": "Derivadas", "der": "anfalir"},
+{"id": "nerainbi", "ab": "Nerainbi", "afi": "ɴɛɾɐʉɴβʉ", "es": "sucio", "cat": "adj.", "def": "Que no está limpio.", "vol": "Nuevo", "sec": "Derivadas", "der": "rainbi"},
+{"id": "godnlin", "ab": "Godnlin", "afi": "ɢoðɴɭʉɴ", "es": "bonito", "cat": "adj.", "def": "Agradable a la vista.", "vol": "Nuevo", "sec": "Derivadas", "der": "goedon"}
 ]
