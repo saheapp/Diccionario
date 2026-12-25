@@ -2343,5 +2343,15 @@
 {"id": "jorodw", "ab": "Jorodw", "afi": "ioɾoðw", "es": "encendedor", "cat": "sust. m.", "def": "Objeto que produce fuego.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "fonjoer"},
 {"id": "munadeb", "ab": "Munadeb", "afi": "ɱɯɴɐðɛβ", "es": "machismo", "cat": "sust. f.", "def": "Actitud que pone al hombre por encima de la mujer.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "munale"},
 {"id": "kitnilan", "ab": "Kitnilan", "afi": "k͡xʉt͡θɴʉɭɐɴ", "es": "escenario", "cat": "sust. m.", "def": "Lugar del teatro donde actúan.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "kitan"},
-{"id": "samhergilan", "ab": "Samhergilan", "afi": "sɐɱhɛɾɡʉɭɐɴ", "es": "cooperativa", "cat": "sust. m.", "def": "Organización donde varios operan juntos.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heirgem"}
+{"id": "samhergilan", "ab": "Samhergilan", "afi": "sɐɱhɛɾɡʉɭɐɴ", "es": "cooperativa", "cat": "sust. m.", "def": "Organización donde varios operan juntos.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heirgem"},
+{"id": "betilbum", "ab": "Betilbum", "afi": "βɛt͡θʉɭβɯɱ", "es": "soborno", "cat": "sust. m.", "def": "Pago para conseguir algo de forma ilegal.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "betgildem"},
+{"id": "perlejun", "ab": "Perlejun", "afi": "p͡ɸɛɾɭɛiɯɴ", "es": "amenaza", "cat": "sust. m.", "def": "Anuncio de un daño.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "perwil"},
+{"id": "wasrouf", "ab": "Wasrouf", "afi": "wɐsɾoɯɸ", "es": "vestido", "cat": "sust. f.", "def": "Prenda de vestir de una pieza.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "wasrugen"},
+{"id": "genemil", "ab": "Genemil", "afi": "ɡɛɴɛɱʉɭ", "es": "cimiento", "cat": "sust. f.", "def": "Base sobre la que se construye.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "efgan"},
+{"id": "gagnejun", "ab": "Gagnejun", "afi": "ɢɐɡɴɛiɯɴ", "es": "desfile", "cat": "sust. m.", "def": "Marcha de personas en un acto.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gagoan"},
+{"id": "esoodw", "ab": "Esoodw", "afi": "ɛsoðw", "es": "paraguas", "cat": "sust. m.", "def": "Objeto que protege de la lluvia.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "esoeri"},
+{"id": "fotwasrugen", "ab": "Fotwasrugen", "afi": "ɸot͡θwɐsɾɯɡɛɴ", "es": "calcetín", "cat": "sust. m.", "def": "Prenda que cubre el pie.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "labfot"},
+{"id": "nirbaum", "ab": "Nirbaum", "afi": "ɴʉɾβɐɯɱ", "es": "conquista", "cat": "sust. m.", "def": "Acción de ganar un lugar por la fuerza.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "nirabem"},
+{"id": "ustelobuem", "ab": "Ustelobuem", "afi": "ɯʂt͡θɛɭoβɯɛɱ", "es": "decomisar", "cat": "verbo", "def": "Quitar algo ilegal a alguien.", "pas": "ustelobuemht", "vol": "Nuevo", "sec": "Derivadas", "der": "usteljem"},
+{"id": "trenmaum", "ab": "Trenmaum", "afi": "t͡θɾɛɴɱɐɯɱ", "es": "tensión", "cat": "sust. m.", "def": "Estado de lo que está apretado o forzado.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "trenomem"}
 ]
