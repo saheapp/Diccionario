@@ -2322,5 +2322,16 @@
 {"id": "telhisten", "ab": "Telhisten", "afi": "t͡θɛɭhʉʂt͡θɛɴ", "es": "instalar", "cat": "verbo", "def": "Colocar algo para que funcione.", "pas": "telhistenht", "vol": "Nuevo", "sec": "Social"},
 {"id": "haideiten", "ab": "Haideiten", "afi": "hɐʉðɛʉt͡θɛɴ", "es": "llamar", "cat": "verbo", "def": "Dirigirse a alguien para que acuda o conteste.", "pas": "haideitenht", "vol": "Nuevo", "sec": "Social"},
 {"id": "aiscaten", "ab": "Aiscaten", "afi": "ɐʉsk͡xɐt͡θɛɴ", "es": "pedir", "cat": "verbo", "def": "Solicitar algo.", "pas": "aiscatenht", "vol": "Nuevo", "sec": "Social"},
-{"id": "croten", "ab": "Croten", "afi": "k͡xɾot͡θɛɴ", "es": "hacer clic", "cat": "verbo", "def": "Pulsar un botón del ratón.", "pas": "crotenht", "vol": "Nuevo", "sec": "Social"}
+{"id": "croten", "ab": "Croten", "afi": "k͡xɾot͡θɛɴ", "es": "hacer clic", "cat": "verbo", "def": "Pulsar un botón del ratón.", "pas": "crotenht", "vol": "Nuevo", "sec": "Social"},
+{"id": "nedaburem", "ab": "Nedaburem", "afi": "ɴɛðɐβɯɾɛɱ", "es": "necesitar", "cat": "verbo", "def": "Tener necesidad de algo.", "pas": "nedaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "nedfal"},
+{"id": "dohbllin", "ab": "Dohbllin", "afi": "ðohβɭʉɴ", "es": "cigarrillo", "cat": "sust. m.", "def": "Rollo pequeño de tabaco para fumar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "dohbel"},
+{"id": "ofrmejurem", "ab": "Ofrmejurem", "afi": "oɸɾɱɛiɯɾɛɱ", "es": "moldear", "cat": "verbo", "def": "Dar forma a algo.", "pas": "ofrmejuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "olform"},
+{"id": "alfrdifurem", "ab": "Alfrdifurem", "afi": "ɐɭɸɾðʉɸɯɾɛɱ", "es": "satisfacer", "cat": "verbo", "def": "Dejar contento o cumplir lo que se pide.", "pas": "alfrdifuremht", "vol": "Nuevo", "sec": "Derivadas", "der": "alafred"},
+{"id": "behafuma", "ab": "Behafuma", "afi": "βɛhɐɸɯɱɐ", "es": "vigilancia", "cat": "sust. n.", "def": "Acción de vigilar.", "art": "na", "vol": "Nuevo", "sec": "Derivadas", "der": "behafigem"},
+{"id": "kentrabum", "ab": "Kentrabum", "afi": "k͡xɛɴt͡θɾɐβɯɱ", "es": "acoso", "cat": "sust. m.", "def": "Acción de acosar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "kentaburem"},
+{"id": "stedaburem", "ab": "Stedaburem", "afi": "ʂt͡θɛðɐβɯɾɛɱ", "es": "forzar", "cat": "verbo", "def": "Hacer fuerza para conseguir algo.", "pas": "stedaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "sterdar"},
+{"id": "stedabum", "ab": "Stedabum", "afi": "ʂt͡θɛðɐβɯɱ", "es": "esfuerzo", "cat": "sust. m.", "def": "Empleo de fuerza para conseguir algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "stedaburem"},
+{"id": "inblikulif", "ab": "Inblikulif", "afi": "ʉɴβɭʉk͡xɯɭʉɸ", "es": "inmersivo", "cat": "adj.", "def": "Que hace sentir dentro de algo.", "vol": "Nuevo", "sec": "Derivadas", "der": "likenem"},
+{"id": "vulfasp", "ab": "Vulfasp", "afi": "vɯɭɸɐsp͡ɸ", "es": "transversal", "cat": "adj.", "def": "Que cruza de un lado a otro.", "vol": "Nuevo", "sec": "Derivadas", "der": "vulf"},
+{"id": "maritmogugem", "ab": "Maritmogugem", "afi": "ɱɐɾʉt͡θɱoɢɯɡɛɱ", "es": "maremoto", "cat": "sust. m.", "def": "Movimiento violento del mar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "maritsen"}
 ]
