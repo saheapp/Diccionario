@@ -2233,5 +2233,6 @@
 {"id": "dosis", "ab": "Dosis", "afi": "ðosʉs", "es": "dosis", "cat": "sust. m.", "def": "Cantidad de una sustancia que se toma de una vez.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"},
 {"id": "cire", "ab": "Cire", "afi": "k͡xʉɾɛ", "es": "cera", "cat": "sust. n.", "def": "Sustancia blanda que producen las abejas.", "art": "na", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos"},
 {"id": "draldosis", "ab": "Draldosis", "afi": "ðɾɐɭðosʉs", "es": "sobredosis", "cat": "sust. m.", "def": "Dosis excesiva de una sustancia.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas"},
-{"id": "cirlin", "ab": "Cirlin", "afi": "k͡xʉɾɭʉɴ", "es": "cerilla", "cat": "sust. m.", "def": "Palito con cabeza que se enciende al frotarlo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "cire"}
+{"id": "cirlin", "ab": "Cirlin", "afi": "k͡xʉɾɭʉɴ", "es": "cerilla", "cat": "sust. m.", "def": "Palito con cabeza que se enciende al frotarlo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "cire"},
+{"id": "autochos", "ab": "Autochos", "afi": "ɐɯt͡θotʃos", "es": "indígena", "cat": "sust.", "def": "Persona originaria del lugar donde vive.", "vol": "Nuevo", "sec": "Sociedad y cultura"}
 ]
