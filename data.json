@@ -2229,5 +2229,5 @@
 {"id": "wedilan", "ab": "Wedilan", "afi": "wɛðʉɭɐɴ", "es": "binario", "cat": "adj.", "def": "Relativo a dos.", "vol": "Nuevo", "sec": "Derivadas", "der": "weid"},
 {"id": "resawes", "ab": "Resawes", "afi": "ɾɛsɐwɛs", "es": "hegemonía", "cat": "sust. m.", "def": "Supremacía de un pueblo sobre otros.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "reis"},
 {"id": "lurknstadol", "ab": "Lurknstadol", "afi": "ɭɯɾk͡xɴʂt͡θɐðoɭ", "es": "empírico", "cat": "adj.", "def": "Basado en la experiencia.", "vol": "Nuevo", "sec": "Derivadas", "der": "lurkenst"},
-{"id": "aurgebgnabum", "ab": "AurGebgnabum", "afi": "ɐɯɾɡɛβɡɴɐβɯɱ", "es": "premisa", "cat": "sust. m.", "def": "Proposición de la que se parte.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gebaginem"}
+{"id": "aurgebgnabum", "ab": "Aurgebgnabum", "afi": "ɐɯɾɡɛβɡɴɐβɯɱ", "es": "premisa", "cat": "sust. m.", "def": "Proposición de la que se parte.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "gebaginem"}
 ]
