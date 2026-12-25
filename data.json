@@ -2379,5 +2379,16 @@
 {"id": "augltewar", "ab": "Augltewar", "afi": "ɐɯɡɭt͡θɛwɐɾ", "es": "oportunidad", "cat": "sust. m.", "def": "Momento adecuado para hacer algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "augelet"},
 {"id": "wanrtewar", "ab": "Wanrtewar", "afi": "wɐɴɾt͡θɛwɐɾ", "es": "precariedad", "cat": "sust. m.", "def": "Estado de lo que es escaso e inseguro.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "wainurt"},
 {"id": "wrasgabum", "ab": "Wrasgabum", "afi": "wɾɐsɢɐβɯɱ", "es": "represión", "cat": "sust. m.", "def": "Acción de reprimir con castigo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "wrasigor"},
-{"id": "wropejun", "ab": "Wropejun", "afi": "wɾop͡ɸɛiɯɴ", "es": "disfraz", "cat": "sust. m.", "def": "Ropa que oculta quién es la persona.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "woropem"}
+{"id": "wropejun", "ab": "Wropejun", "afi": "wɾop͡ɸɛiɯɴ", "es": "disfraz", "cat": "sust. m.", "def": "Ropa que oculta quién es la persona.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "woropem"},
+{"id": "halutsem", "ab": "Halutsem", "afi": "hɐɭɯt͡θsɛɱ", "es": "retener", "cat": "verbo", "def": "Mantener a alguien o algo sin dejarlo ir.", "pas": "halutsemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "udagrem", "ab": "Udagrem", "afi": "ɯðɐɡɾɛɱ", "es": "retar", "cat": "verbo", "def": "Invitar a alguien a probar su fuerza o habilidad.", "pas": "udagremht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "elersem", "ab": "Elersem", "afi": "ɛɭɛɾsɛɱ", "es": "alcanzar", "cat": "verbo", "def": "Llegar hasta algo o a alguien.", "pas": "elersemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "tawejen", "ab": "Tawejen", "afi": "t͡θɐwɛiɛɴ", "es": "activo", "cat": "adj.", "def": "Que obra o se mueve con energía.", "vol": "Nuevo", "sec": "Adjetivos"},
+{"id": "sorgihes", "ab": "Sorgihes", "afi": "soɾɡʉhɛs", "es": "bruja", "cat": "sust. m.", "def": "Mujer con poderes mágicos.", "art": "ta", "vol": "Nuevo", "sec": "Sociedad y cultura"},
+{"id": "haltsabum", "ab": "Haltsabum", "afi": "hɐɭt͡θsɐβɯɱ", "es": "secuestro", "cat": "sust. m.", "def": "Acción de retener a alguien contra su voluntad.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "halutsem"},
+{"id": "udgrejun", "ab": "Udgrejun", "afi": "ɯðɡɾɛiɯɴ", "es": "desafío", "cat": "sust. m.", "def": "Acción de retar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "udagrem"},
+{"id": "elrsabum", "ab": "Elrsabum", "afi": "ɛɭɾsɐβɯɱ", "es": "alcance", "cat": "sust. m.", "def": "Distancia a la que se llega.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "elersem"},
+{"id": "tawjnewol", "ab": "Tawjnewol", "afi": "t͡θɐwiɴɛwoɭ", "es": "activista", "cat": "sust. f.", "def": "Persona que actúa con energía por una causa.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "tawejen"},
+{"id": "sorghsubel", "ab": "Sorghsubel", "afi": "soɾχsɯβɛɭ", "es": "brujería", "cat": "sust. f.", "def": "Práctica de la magia de las brujas.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "sorgihes"},
+{"id": "falwdodw", "ab": "Falwdodw", "afi": "ɸɐɭwðoðw", "es": "barrera", "cat": "sust. m.", "def": "Obstáculo que cierra el paso.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "falwadi"}
 ]
