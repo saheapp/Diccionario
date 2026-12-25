@@ -2333,5 +2333,15 @@
 {"id": "stedabum", "ab": "Stedabum", "afi": "ʂt͡θɛðɐβɯɱ", "es": "esfuerzo", "cat": "sust. m.", "def": "Empleo de fuerza para conseguir algo.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "stedaburem"},
 {"id": "inblikulif", "ab": "Inblikulif", "afi": "ʉɴβɭʉk͡xɯɭʉɸ", "es": "inmersivo", "cat": "adj.", "def": "Que hace sentir dentro de algo.", "vol": "Nuevo", "sec": "Derivadas", "der": "likenem"},
 {"id": "vulfasp", "ab": "Vulfasp", "afi": "vɯɭɸɐsp͡ɸ", "es": "transversal", "cat": "adj.", "def": "Que cruza de un lado a otro.", "vol": "Nuevo", "sec": "Derivadas", "der": "vulf"},
-{"id": "maritmogugem", "ab": "Maritmogugem", "afi": "ɱɐɾʉt͡θɱoɢɯɡɛɱ", "es": "maremoto", "cat": "sust. m.", "def": "Movimiento violento del mar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "maritsen"}
+{"id": "maritmogugem", "ab": "Maritmogugem", "afi": "ɱɐɾʉt͡θɱoɢɯɡɛɱ", "es": "maremoto", "cat": "sust. m.", "def": "Movimiento violento del mar.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "maritsen"},
+{"id": "samgabelrem", "ab": "Samgabelrem", "afi": "sɐɱɢɐβɛɭɾɛɱ", "es": "conectar", "cat": "verbo", "def": "Unir una cosa con otra para que funcionen juntas.", "pas": "samgabelremht", "vol": "Nuevo", "sec": "Derivadas", "der": "gabelgarem"},
+{"id": "entgabelrem", "ab": "Entgabelrem", "afi": "ɛɴt͡θɢɐβɛɭɾɛɱ", "es": "desconectar", "cat": "verbo", "def": "Separar lo que estaba unido y funcionaba junto.", "pas": "entgabelremht", "vol": "Nuevo", "sec": "Derivadas", "der": "gabelgarem"},
+{"id": "flihesem", "ab": "Flihesem", "afi": "ɸɭʉhɛsɛɱ", "es": "evadir", "cat": "verbo", "def": "Escapar de algo o de alguien.", "pas": "flihesemht", "vol": "Nuevo", "sec": "Derivadas", "der": "flihersem"},
+{"id": "trenoburem", "ab": "Trenoburem", "afi": "t͡θɾɛɴoβɯɾɛɱ", "es": "oprimir", "cat": "verbo", "def": "Apretar o someter con fuerza.", "pas": "trenoburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "trenomem"},
+{"id": "konpejun", "ab": "Konpejun", "afi": "k͡xoɴp͡ɸɛiɯɴ", "es": "teclado", "cat": "sust. m.", "def": "Conjunto de botones para escribir.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "konop"},
+{"id": "fotejun", "ab": "Fotejun", "afi": "ɸot͡θɛiɯɴ", "es": "patada", "cat": "sust. m.", "def": "Golpe dado con el pie.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "labfot"},
+{"id": "jorodw", "ab": "Jorodw", "afi": "ioɾoðw", "es": "encendedor", "cat": "sust. m.", "def": "Objeto que produce fuego.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "fonjoer"},
+{"id": "munadeb", "ab": "Munadeb", "afi": "ɱɯɴɐðɛβ", "es": "machismo", "cat": "sust. f.", "def": "Actitud que pone al hombre por encima de la mujer.", "art": "sa", "vol": "Nuevo", "sec": "Derivadas", "der": "munale"},
+{"id": "kitnilan", "ab": "Kitnilan", "afi": "k͡xʉt͡θɴʉɭɐɴ", "es": "escenario", "cat": "sust. m.", "def": "Lugar del teatro donde actúan.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "kitan"},
+{"id": "samhergilan", "ab": "Samhergilan", "afi": "sɐɱhɛɾɡʉɭɐɴ", "es": "cooperativa", "cat": "sust. m.", "def": "Organización donde varios operan juntos.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "heirgem"}
 ]
