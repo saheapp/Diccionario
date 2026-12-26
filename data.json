@@ -2608,7 +2608,7 @@
 {"id": "f-usire", "ab": "Usire!", "afi": "ɯsʉɾɛ", "es": "¡fuera!", "cat": "frase", "def": "Orden de salir.", "vol": "Nuevo", "sec": "Expresiones"},
 {"id": "f-aupae", "ab": "Aupae!", "afi": "ɐɯp͡ɸɐɛ", "es": "¡ea!", "cat": "frase", "def": "Anima o apremia a hacer algo.", "vol": "Nuevo", "sec": "Expresiones"},
 {"id": "f-goraiu", "ab": "Goraiu!", "afi": "ɢoɾɐʉɯ", "es": "¡arriba!", "cat": "frase", "def": "Orden de levantarse o de subir.", "vol": "Nuevo", "sec": "Expresiones"},
-{"id": "f-tendeh", "ab": "Tendeh!", "afi": "t͡θɛɴðɛh", "es": "¡quieto!", "cat": "frase", "def": "Orden de no moverse.", "vol": "Nuevo", "sec": "Expresiones"},
+{"id": "f-thef", "ab": "Thef!", "afi": "t͡θhɛɸ", "es": "¡quieto!", "cat": "frase", "def": "Orden de no moverse.", "vol": "Nuevo", "sec": "Expresiones"},
 {"id": "f-hajrua", "ab": "Hajrua!", "afi": "hɐiɾɯɐ", "es": "¡firmes!", "cat": "frase", "def": "Orden militar de ponerse en posición firme.", "vol": "Nuevo", "sec": "Expresiones"},
 {"id": "f-pewra", "ab": "Pewra!", "afi": "p͡ɸɛwɾɐ", "es": "¡socorro!", "cat": "frase", "def": "Petición urgente de ayuda.", "vol": "Nuevo", "sec": "Expresiones"},
 {"id": "f-koner", "ab": "Koner!", "afi": "k͡xoɴɐː", "es": "¡ánimo!", "cat": "frase", "def": "Anima a seguir adelante.", "vol": "Nuevo", "sec": "Expresiones"},
