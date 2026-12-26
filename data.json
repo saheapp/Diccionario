@@ -2565,5 +2565,16 @@
 {"id": "intpaburem", "ab": "Intpaburem", "afi": "ʉɴt͡θp͡ɸɐβɯɾɛɱ", "es": "atañer", "cat": "verbo", "def": "Corresponder o concernir a alguien.", "pas": "intpaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "intapaburem"},
 {"id": "samolmem", "ab": "Samolmem", "afi": "sɐɱoɭɱɛɱ", "es": "constar", "cat": "verbo", "def": "Ser cierto y estar registrado algo.", "pas": "samolmemht", "vol": "Nuevo", "sec": "Derivadas", "der": "olmen"},
 {"id": "fistlun", "ab": "Fistlun", "afi": "ɸʉʂt͡θɭɯɴ", "es": "silbido", "cat": "sust. m.", "def": "Sonido agudo producido al soplar por los labios o por un tubo estrecho.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
-{"id": "fistlnaburem", "ab": "Fistlnaburem", "afi": "ɸʉʂt͡θɭɴɐβɯɾɛɱ", "es": "silbar", "cat": "verbo", "def": "Producir silbidos.", "pas": "fistlnaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "fistlun"}
+{"id": "fistlnaburem", "ab": "Fistlnaburem", "afi": "ɸʉʂt͡θɭɴɐβɯɾɛɱ", "es": "silbar", "cat": "verbo", "def": "Producir silbidos.", "pas": "fistlnaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "fistlun"},
+{"id": "wairem", "ab": "Wairem", "afi": "wɐʉɾɛɱ", "es": "resultar", "cat": "verbo", "def": "Llegar a ser algo o producirse como consecuencia.", "pas": "wairemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "merlem", "ab": "Merlem", "afi": "ɱɛɾɭɛɱ", "es": "merecer", "cat": "verbo", "def": "Ser digno de algo por lo que se es o se hace.", "pas": "merlemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "furaem", "ab": "Furaem", "afi": "ɸɯɾɐɛɱ", "es": "proceder", "cat": "verbo", "def": "Avanzar o actuar de una manera determinada.", "pas": "furaemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "dafelem", "ab": "Dafelem", "afi": "ðɐɸɛɭɛɱ", "es": "corresponder", "cat": "verbo", "def": "Ser algo propio de alguien o ajustarse a otra cosa.", "pas": "dafelemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "erinsem", "ab": "Erinsem", "afi": "ɛɾʉɴsɛɱ", "es": "concernir", "cat": "verbo", "def": "Afectar o interesar algo a alguien.", "pas": "erinsemht", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
+{"id": "inbdarem", "ab": "Inbdarem", "afi": "ʉɴβðɐɾɛɱ", "es": "inmutarse", "cat": "verbo", "def": "Alterarse o cambiar de expresión ante algo.", "pas": "inbdaremht", "vol": "Nuevo", "sec": "Derivadas", "der": "daroem"},
+{"id": "auf", "ab": "Auf", "afi": "ɐɯɸ", "es": "¡uf!", "cat": "interj.", "def": "Expresa cansancio, alivio o fastidio.", "vol": "Nuevo", "sec": "Social"},
+{"id": "f-baleuremkringe", "ab": "Baleurem kringe", "afi": "βɐɭɛɯɾɛɱ k͡xɾʉŋɛ", "es": "merecer la pena", "cat": "frase", "def": "Compensar el esfuerzo o el sentimiento que cuesta algo.", "vol": "Nuevo", "sec": "Expresiones"},
+{"id": "f-hanbanetfon", "ab": "Hanbanet fon", "afi": "hɐɴβɐɴɛt͡θ ɸoɴ", "es": "tratarse de", "cat": "frase", "def": "Indicar de qué asunto o persona se habla.", "vol": "Nuevo", "sec": "Expresiones"},
+{"id": "f-torvtaugelet", "ab": "Torvt augelet", "afi": "t͡θoɾvt͡θ ɐɯɡɛɭɛt͡θ", "es": "venir a cuento", "cat": "frase", "def": "Ser oportuno o pertinente en un momento dado.", "vol": "Nuevo", "sec": "Expresiones"},
+{"id": "f-neordsunem", "ab": "Ne ordsunem", "afi": "ɴɛ oɾðsɯɴɛɱ", "es": "rechistar", "cat": "frase", "def": "Protestar o responder con palabras; se usa con negación.", "vol": "Nuevo", "sec": "Expresiones"}
 ]
