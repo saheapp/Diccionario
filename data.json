@@ -2670,7 +2670,7 @@
 {"id": "rumt", "ab": "Rumt", "afi": "ɾɯɱt͡θ", "es": "operación", "cat": "sust. m.", "def": "Conjunto de acciones que se hacen para lograr algo.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "gemen", "ab": "Gemen", "afi": "ɡɛɱɛɴ", "es": "poblado", "cat": "sust. m.", "def": "Lugar con casas donde vive gente.", "art": "ta", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
 {"id": "stat", "ab": "Stat", "afi": "ʂt͡θɐt͡θ", "es": "estado", "cat": "sust. m.", "def": "Organización política que gobierna un territorio y a su población.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración", "sin": ["alestat"]},
-{"id": "stadt", "ab": "Stadt", "afi": "ʂt͡θɐðt͡θ", "es": "estado (entidad)", "cat": "sust. m.", "def": "Entidad territorial con gobierno propio dentro de un país, como el estado número diez.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "stadt", "ab": "Stadt", "afi": "ʂt͡θɐðt͡θ", "es": "estado (entidad)", "cat": "sust. m.", "def": "Entidad territorial con gobierno propio dentro de un país.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "stet", "ab": "Stet", "afi": "ʂt͡θɛt͡θ", "es": "estado de ánimo", "cat": "sust. m.", "def": "Disposición emocional de una persona.", "art": "ta", "vol": "Nuevo", "sec": "Mente, emoción y abstractos"},
 {"id": "land", "ab": "Land", "afi": "ɭɐɴð", "es": "país", "cat": "sust. f.", "def": "Territorio con gobierno y población propios.", "art": "sa", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "nord", "ab": "Nord", "afi": "ɴoɾð", "es": "norte", "cat": "sust. f.", "def": "Punto cardinal hacia el que apunta la brújula.", "art": "sa", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
