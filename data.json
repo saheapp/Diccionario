@@ -86,7 +86,7 @@
 {"id": "garusenifurem", "ab": "Garusenifurem", "afi": "ɢɐɾɯsɛɴʉɸɯɾɛɱ", "es": "justificar", "cat": "verbo", "def": "Mostrar que algo es justo o conforme a lo debido.", "pas": "garusenifuremht", "vol": "Nuevo", "sec": "Adjetivos", "der": "garusen"},
 {"id": "ligberd", "ab": "Ligberd", "afi": "ɭʉɡβɛɾð", "es": "igual", "cat": "adj.", "def": "Que no se distingue de otra cosa en alguna cualidad.", "vol": "Nuevo", "sec": "Adjetivos"},
 {"id": "ligberdaburem", "ab": "Ligberdaburem", "afi": "ɭʉɡβɛɾðɐβɯɾɛɱ", "es": "igualar", "cat": "verbo", "def": "Hacer igual una cosa a otra.", "pas": "ligberdaburemht", "vol": "Nuevo", "sec": "Adjetivos", "der": "ligberd"},
-{"id": "burhaub", "ab": "Burhaub", "afi": "βɯɾhɐɯβ", "es": "cabeza", "cat": "sust. f.", "def": "Parte superior del cuerpo donde están los ojos, la boca y el cerebro.", "art": "sa", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
+{"id": "burhet", "ab": "Burhet", "afi": "βɯɾhɛt͡θ", "es": "cabeza", "cat": "sust. f.", "def": "Parte superior del cuerpo donde están los ojos, la boca y el cerebro.", "art": "sa", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "hanges", "ab": "Hanges", "afi": "hɐŋɛs", "es": "mano", "cat": "sust. m.", "def": "Parte del cuerpo al final del brazo, con la que se agarra.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "eabegau", "ab": "Eabegau", "afi": "ɛɐβɛɢɐɯ", "es": "ojo", "cat": "sust. n.", "def": "Órgano del cuerpo con el que se ve.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
 {"id": "sajaho", "ab": "Sajaho", "afi": "sɐiɐho", "es": "boca", "cat": "sust. n.", "def": "Abertura de la cara por donde se come y se habla.", "art": "na", "vol": "Nuevo", "sec": "Cuerpo y naturaleza"},
@@ -944,7 +944,7 @@
 {"id": "toarmos", "ab": "Toarmos", "afi": "t͡θoɐɾɱos", "es": "tormentón", "cat": "sust. m.", "def": "Tormenta fuerte.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "toarm"},
 {"id": "fonjoeros", "ab": "Fonjoeros", "afi": "ɸoɴioɛɾos", "es": "fogón", "cat": "sust. m.", "def": "Fuego grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "fonjoer"},
 {"id": "hangesos", "ab": "Hangesos", "afi": "hɐŋɛsos", "es": "manaza", "cat": "sust. m.", "def": "Mano grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "hanges"},
-{"id": "burhaubos", "ab": "Burhaubos", "afi": "βɯɾhɐɯβos", "es": "cabezota", "cat": "sust. m.", "def": "Cabeza grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "burhaub"},
+{"id": "kapos", "ab": "Kapos", "afi": "k͡xɐp͡ɸos", "es": "cabezota", "cat": "sust. m.", "def": "Cabeza grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "kapt"},
 {"id": "sajahos", "ab": "Sajahos", "afi": "sɐiɐhos", "es": "bocaza", "cat": "sust. m.", "def": "Boca grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sajaho"},
 {"id": "sutoros", "ab": "Sutoros", "afi": "sɯt͡θoɾos", "es": "narizota", "cat": "sust. m.", "def": "Nariz grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "sutor"},
 {"id": "eabegaos", "ab": "Eabegaos", "afi": "ɛɐβɛɢɐos", "es": "ojazo", "cat": "sust. m.", "def": "Ojo grande.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "eabegau"},
@@ -2681,8 +2681,8 @@
 {"id": "wain", "ab": "Wain", "afi": "wɐʉɴ", "es": "vino", "cat": "sust. m.", "def": "Bebida alcohólica que se obtiene de la uva.", "art": "ta", "vol": "Nuevo", "sec": "Alimentos, materiales y objetos", "sin": ["wein"]},
 {"id": "mastel", "ab": "Mastel", "afi": "ɱɐʂt͡θɛɭ", "es": "sitio", "cat": "sust. f.", "def": "Lugar o espacio que ocupa algo.", "art": "sa", "vol": "Nuevo", "sec": "Hogar, ciudad y objetos"},
 {"id": "wirf", "ab": "Wirf", "afi": "wʉɾɸ", "es": "podrido", "cat": "adj.", "def": "Que se ha pudrido.", "vol": "Nuevo", "sec": "Adjetivos", "sin": ["rotthnouf"]},
-{"id": "kaplin", "ab": "Kaplin", "afi": "k͡xɐp͡ɸɭʉɴ", "es": "capítulo", "cat": "sust. m.", "def": "Cada una de las partes en que se divide un libro o un escrito.", "art": "ta", "vol": "Nuevo", "sec": "Sociedad y cultura"},
-{"id": "artlin", "ab": "Artlin", "afi": "ɐɾt͡θɭʉɴ", "es": "artículo", "cat": "sust. m.", "def": "Cada una de las partes numeradas de una ley o un escrito.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "kaplin", "ab": "Kaplin", "afi": "k͡xɐp͡ɸɭʉɴ", "es": "capítulo", "cat": "sust. m.", "def": "Cada una de las partes en que se divide un libro o un escrito.", "art": "ta", "vol": "Nuevo", "sec": "Sociedad y cultura", "der": "kapt"},
+{"id": "artlin", "ab": "Artlin", "afi": "ɐɾt͡θɭʉɴ", "es": "artículo", "cat": "sust. m.", "def": "Cada una de las partes numeradas de una ley o un escrito.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración", "der": "arten"},
 {"id": "wapn", "ab": "Wapn", "afi": "wɐp͡ɸɴ", "es": "arma", "cat": "sust. m.", "def": "Instrumento para atacar o defenderse.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
 {"id": "grup", "ab": "Grup", "afi": "ɡɾɯp͡ɸ", "es": "grupo", "cat": "sust. m.", "def": "Conjunto de personas o cosas reunidas.", "art": "ta", "vol": "Nuevo", "sec": "Sociedad y cultura"},
 {"id": "sektor", "ab": "Sektor", "afi": "sɛk͡xt͡θoɾ", "es": "sector", "cat": "sust. m.", "def": "Parte de un conjunto con características propias.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
@@ -2712,5 +2712,7 @@
 {"id": "noma", "ab": "Noma", "afi": "ɴoɱɐ", "es": "nombre", "cat": "sust. n.", "def": "Palabra con la que se llama a una persona o cosa.", "art": "na", "vol": "Nuevo", "sec": "Sociedad y cultura", "sin": ["namneb"]},
 {"id": "club", "ab": "Club", "afi": "k͡xɭɯβ", "es": "club", "cat": "sust. f.", "def": "Asociación de personas con una actividad común.", "art": "sa", "vol": "Nuevo", "sec": "Sociedad y cultura"},
 {"id": "kirmeg", "ab": "Kirmeg", "afi": "k͡xʉɾɱɛɡ", "es": "manifiesto", "cat": "sust. f.", "def": "Escrito público en el que se expone una posición o un programa.", "art": "sa", "vol": "Nuevo", "sec": "Sociedad y cultura"},
-{"id": "fagaranhaint", "ab": "Fagaranhaint", "afi": "ɸɐɢɐɾɐɴhɐʉɴt͡θ", "es": "Fahrenheit", "cat": "sust. m.", "def": "Escala de temperatura en la que el agua se congela a 32 grados.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"}
+{"id": "fagaranhaint", "ab": "Fagaranhaint", "afi": "ɸɐɢɐɾɐɴhɐʉɴt͡θ", "es": "Fahrenheit", "cat": "sust. m.", "def": "Escala de temperatura en la que el agua se congela a 32 grados.", "art": "ta", "vol": "Nuevo", "sec": "Color, luz y clima"},
+{"id": "kapt", "ab": "Kapt", "afi": "k͡xɐp͡ɸt͡θ", "es": "cabeza (mando)", "cat": "sust. m.", "def": "Parte principal de algo, o persona o lugar que lo dirige.", "art": "ta", "vol": "Nuevo", "sec": "Estado, ley y administración"},
+{"id": "arten", "ab": "Arten", "afi": "ɐɾt͡θɛɴ", "es": "articulación", "cat": "sust. m.", "def": "Unión entre dos huesos o partes que permite moverlas.", "art": "ta", "vol": "Nuevo", "sec": "Cuerpo y salud"}
 ]
