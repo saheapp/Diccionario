@@ -2722,5 +2722,7 @@
 {"id": "artabum", "ab": "Artabum", "afi": "ɐɾt͡θɐβɯɱ", "es": "articulación", "cat": "sust. m.", "def": "Acción y efecto de articular.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "artaburem"},
 {"id": "artasp", "ab": "Artasp", "afi": "ɐɾt͡θɐsp͡ɸ", "es": "articular", "cat": "adj.", "def": "De las articulaciones.", "vol": "Nuevo", "sec": "Derivadas", "der": "arten"},
 {"id": "holkat", "ab": "Holkat", "afi": "hoɭk͡xɐt͡θ", "es": "universo", "cat": "sust. m.", "def": "Conjunto de todo lo que existe.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
-{"id": "tot", "ab": "Tot", "afi": "t͡θot͡θ", "es": "todo", "cat": "indefinido", "def": "Todo.", "vol": "Nuevo", "sec": "Gramática"}
+{"id": "tot", "ab": "Tot", "afi": "t͡θot͡θ", "es": "todo", "cat": "indefinido", "def": "Todo.", "vol": "Nuevo", "sec": "Gramática"},
+{"id": "cordasp", "ab": "Cordasp", "afi": "k͡xoɾðɐsp͡ɸ", "es": "gubernamental", "cat": "adj.", "def": "De los gobiernos.", "vol": "Nuevo", "sec": "Derivadas", "der": "cordem"},
+{"id": "hlktasp", "ab": "Hlktasp", "afi": "hɭk͡xt͡θɐsp͡ɸ", "es": "universal", "cat": "adj.", "def": "Del universo.", "vol": "Nuevo", "sec": "Derivadas", "der": "holkat"}
 ]
