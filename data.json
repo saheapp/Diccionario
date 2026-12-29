@@ -2720,5 +2720,7 @@
 {"id": "kapasp", "ab": "Kapasp", "afi": "k͡xɐp͡ɸɐsp͡ɸ", "es": "capital", "cat": "adj.", "def": "Principal o muy importante.", "vol": "Nuevo", "sec": "Derivadas", "der": "kapt"},
 {"id": "artaburem", "ab": "Artaburem", "afi": "ɐɾt͡θɐβɯɾɛɱ", "es": "articular", "cat": "verbo", "def": "Unir partes de modo que se muevan o funcionen juntas.", "pas": "artaburemht", "vol": "Nuevo", "sec": "Derivadas", "der": "arten"},
 {"id": "artabum", "ab": "Artabum", "afi": "ɐɾt͡θɐβɯɱ", "es": "articulación", "cat": "sust. m.", "def": "Acción y efecto de articular.", "art": "ta", "vol": "Nuevo", "sec": "Derivadas", "der": "artaburem"},
-{"id": "artasp", "ab": "Artasp", "afi": "ɐɾt͡θɐsp͡ɸ", "es": "articular", "cat": "adj.", "def": "De las articulaciones.", "vol": "Nuevo", "sec": "Derivadas", "der": "arten"}
+{"id": "artasp", "ab": "Artasp", "afi": "ɐɾt͡θɐsp͡ɸ", "es": "articular", "cat": "adj.", "def": "De las articulaciones.", "vol": "Nuevo", "sec": "Derivadas", "der": "arten"},
+{"id": "holkat", "ab": "Holkat", "afi": "hoɭk͡xɐt͡θ", "es": "universo", "cat": "sust. m.", "def": "Conjunto de todo lo que existe.", "art": "ta", "vol": "Nuevo", "sec": "Animales, plantas y paisaje"},
+{"id": "tot", "ab": "Tot", "afi": "t͡θot͡θ", "es": "todo", "cat": "indefinido", "def": "Todo.", "vol": "Nuevo", "sec": "Gramática"}
 ]
